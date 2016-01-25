@@ -20,6 +20,8 @@ Pratik Gundlupet Venkatesh - [pgundlupetvenkatesh](https://github.com/pgundlupet
 
 Rahul Gaikwad [rahulhgaikwad] (https://github.com/rahulhgaikwad)
 
+Rahul Shinde - [rahulvshinde] (https://github.com/rahulvshinde)
+
 Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 
 Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
