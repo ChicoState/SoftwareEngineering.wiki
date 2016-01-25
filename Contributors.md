@@ -16,5 +16,4 @@ Amit Shinde [amits83](https://github.com/amits83)
 
 Rahul Gaikwad https://github.com/rahulhgaikwad
 
-Tejas Patil https://github.com/tpatil2
-
+Tejas Patil - [tpatil2] (https://github.com/tpatil2)
