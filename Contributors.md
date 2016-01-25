@@ -18,7 +18,7 @@ Parag Agrawal [pagrawal1407] (https://github.com/pagrawal1407)
 
 Pratik Gundlupet Venkatesh - [pgundlupetvenkatesh](https://github.com/pgundlupetvenkatesh)
 
-Rahul Gaikwad https://github.com/rahulhgaikwad
+Rahul Gaikwad [rahulhgaikwad] (https://github.com/rahulhgaikwad)
 
 Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 
