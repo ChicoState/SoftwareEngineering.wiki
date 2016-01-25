@@ -20,3 +20,5 @@ Parag Agrawal [pagrawal1407] (https://github.com/pagrawal1407)
 Rahul Gaikwad https://github.com/rahulhgaikwad
 
 Tejas Patil - [tpatil2] (https://github.com/tpatil2)
+
+Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
