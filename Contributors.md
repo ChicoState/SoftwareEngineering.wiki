@@ -25,3 +25,5 @@ Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
 
 Niranjan Molkeri - [nmolkeri] (https://github.com/nmolkeri)
+
+Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
