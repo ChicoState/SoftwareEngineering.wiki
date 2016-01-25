@@ -10,6 +10,8 @@ Dr. Kevin Buffardi - [kbuffardi](https://github.com/kbuffardi)
 
 Akshay Deo - [deoakshay](https://github.com/deoakshay)
 
+Akshay Joshi - [joshiakshay91] (https://github.com/joshiakshay91)
+
 Amit Shinde [amits83](https://github.com/amits83)
 
 Rahul Gaikwad https://github.com/rahulhgaikwad
