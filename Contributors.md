@@ -8,3 +8,4 @@ Dr. Kevin Buffardi - [kbuffardi](https://github.com/kbuffardi)
 *Listed alphabetically by first name*
 
 Akshay Deo https://github.com/deoakshay
+Tejas Patil https://github.com/tpatil2
