@@ -35,3 +35,5 @@ Priyanka Bandaru - [pbandaru] (https://github.com/priyankabandaru)
 Luis Cheung - [lcheung90] (https://github.com/lcheung90)
 
 Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
+
+Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
