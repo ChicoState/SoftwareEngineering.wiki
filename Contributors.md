@@ -14,6 +14,8 @@ Akshay Joshi - [joshiakshay91] (https://github.com/joshiakshay91)
 
 Amit Shinde [amits83](https://github.com/amits83)
 
+Kshitija Karkar - [kshitijakarkar](https://github.com/kshitijakarkar)
+
 Parag Agrawal [pagrawal1407] (https://github.com/pagrawal1407)
 
 Pratik Gundlupet Venkatesh - [pgundlupetvenkatesh](https://github.com/pgundlupetvenkatesh)
