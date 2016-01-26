@@ -7,6 +7,7 @@ Dr. Kevin Buffardi - [kbuffardi](https://github.com/kbuffardi)
 ## Students
 *Listed alphabetically by first name*
 
+Akshay Bembalkar - [akshaybembalkar](https://github.com/akshaybembalkar)
 
 Akshay Deo - [deoakshay](https://github.com/deoakshay)
 
