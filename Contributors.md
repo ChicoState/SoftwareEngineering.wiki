@@ -33,3 +33,5 @@ Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 Priyanka Bandaru - [pbandaru] (https://github.com/priyankabandaru)
 
 Luis Cheung - [lcheung90] (https://github.com/lcheung90)
+
+Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
