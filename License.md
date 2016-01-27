@@ -21,11 +21,12 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 * [Source](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3))
 
 ## Apache License
+- It allows the user of the software the freedom to use the software for any purpose, to distribute it, to    modify it, and to distribute modified versions of the software, under the terms of the license, without concern for royalties.(https://en.wikipedia.org/wiki/Apache_License)
+
 
 ## Mozilla Public License (MPL 2.0)
 
 - Its a Simple Copyleft license.
-- It allows the user of the software the freedom to use the software for any purpose, to distribute it, to    modify it, and to distribute modified versions of the software, under the terms of the license, without concern for royalties.(https://en.wikipedia.org/wiki/Apache_License)
 
 ## Eclipse Public License (1.0)
 
