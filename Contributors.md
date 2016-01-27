@@ -56,3 +56,5 @@ Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
 Satyajeet Swamy - [satyajeetswamy] (https://github.com/satyajeetswamy)
 
 Vikrantsinh Karande - [vkarande] (https://github.com/vkarande)
+
+Sumeet Tulsani - [stulsani] (https://github.com/stulsani)
