@@ -22,6 +22,7 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 * There is no warranty for this free software 
 * [Source](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3))
   (http://www.gnu.org/licenses/gpl-3.0.en.html)
+
 ## Apache License
 - It allows the user of the software the freedom to use the software for any purpose, to distribute it, to    modify it, and to distribute modified versions of the software, under the terms of the license, without concern for royalties.(https://en.wikipedia.org/wiki/Apache_License)
 - permissive free software.
