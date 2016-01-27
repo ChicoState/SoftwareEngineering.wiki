@@ -1,5 +1,12 @@
 ## MIT License
+* Permissive free software license
+* Also compatible with copyleft license
+* It comes under FOSS license
+* Very limited restrictions on reuse
+* According to Github data, it is the most popular one
+* MIT license can be integrated into GPL
 
+The MIT license specifically grants the right to "sublicense" in the text of the license itself
 ## GNU GPL v3
 
 ## Apache License
