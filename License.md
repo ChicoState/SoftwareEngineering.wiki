@@ -8,7 +8,7 @@
 * According to Github data, it is the most popular one
 * MIT license can be integrated into GPL
 * The MIT license specifically grants the right to "sublicense" in the text of the license itself
-
+* Notable Software licenses with MIT License: Ruby on Rails, Node.js, jQuery and the X Window System
 Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 
