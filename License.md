@@ -15,6 +15,8 @@ Source [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 * Must include license
 * Can be used for commercial use
 * Cannot hold liable and cannot sublicense
+[Source](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3))
+
 ## Apache License
 
 ## Mozilla Public License (MPL 2.0)
