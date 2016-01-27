@@ -19,6 +19,8 @@ Chaitanya Srinivas Ponnapalli - [chaitanyasponnapalli](https://github.com/chaita
 
 Kshitija Karkar - [kshitijakarkar](https://github.com/kshitijakarkar)
 
+Meghana Mancheela - [meghanamancheela] (https://github.com/meghanamancheela)
+
 Parag Agrawal [pagrawal1407] (https://github.com/pagrawal1407)
 
 Pooja Shende [poojadshende](https://github.com/poojadshende)
