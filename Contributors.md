@@ -37,6 +37,8 @@ Pooja Shende [poojadshende](https://github.com/poojadshende)
 
 Pratik Gundlupet Venkatesh - [pgundlupetvenkatesh](https://github.com/pgundlupetvenkatesh)
 
+Priyanka Bandaru - [pbandaru] (https://github.com/priyankabandaru)
+
 Rahul Gaikwad [rahulhgaikwad] (https://github.com/rahulhgaikwad)
 
 Rahul Shinde - [rahulvshinde] (https://github.com/rahulvshinde)
@@ -46,8 +48,6 @@ Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
 
 Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
- 
-Priyanka Bandaru - [pbandaru] (https://github.com/priyankabandaru)
 
 Luis Cheung - [lcheung90] (https://github.com/lcheung90)
 
