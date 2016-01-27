@@ -7,6 +7,8 @@ Dr. Kevin Buffardi - [kbuffardi](https://github.com/kbuffardi)
 ## Students
 *Listed alphabetically by first name*
 
+Abhinav Gupta - [abhi951990](https://github.com/abhi951990)
+
 Akshay Bembalkar - [akshaybembalkar](https://github.com/akshaybembalkar)
 
 Akshay Deo - [deoakshay](https://github.com/deoakshay)
