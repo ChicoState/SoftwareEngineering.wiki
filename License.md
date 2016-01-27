@@ -34,8 +34,8 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 1. The Unlicense is a template for disclaiming copyright monopoly interest in software you've written; 
    in other words, it is a template for dedicating your software to the public domain.
 2. This is free and unencumbered software released into the public domain.
-3. Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in source    
-   code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any
+3. Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in 
+   source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any
    means.(http://unlicense.org)
 3. There are four common ways that works arrive in the public domain:
       -the copyright has expired
