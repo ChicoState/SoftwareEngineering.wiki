@@ -1,1 +1,10 @@
+Resources for finding FOSS projects:
+* [FOSS Projects Interested in Mentoring Students/Educators](http://teachingopensource.org/index.php/FOSS_Mentor_Projects#FOSS_Projects_Interested_in_Mentoring_Students.2FEducators)
+* [HFOSS Communities](http://foss2serve.org/index.php/HFOSS_Communities)
+* [OpenHub](https://www.openhub.net/)
+
 # Project ideas
+
+* BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
+* MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
+
