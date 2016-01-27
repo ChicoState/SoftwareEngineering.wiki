@@ -26,3 +26,4 @@ means.
       -the copyright owner failed to follow copyright renewal rules
       -the copyright owner deliberately places it in the public domain, known as “dedication,” or
       -copyright law does not protect this type of work.
+    (http://fairuse.stanford.edu/overview/public-domain/welcome/)
