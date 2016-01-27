@@ -15,13 +15,13 @@ Akshay Deo - [deoakshay](https://github.com/deoakshay)
 
 Akshay Gore - [akshaygore06] (https://github.com/akshaygore06)
 
-Arjun Arun Kumar - [aarunkumar] (https://github.com/aarunkumar)
-
 Akshay Jain - [akshjain83] (https://github.com/akshjain83)
 
 Akshay Joshi - [joshiakshay91] (https://github.com/joshiakshay91)
 
 Amit Shinde [amits83](https://github.com/amits83)
+
+Arjun Arun Kumar - [aarunkumar] (https://github.com/aarunkumar)
 
 Chaitanya Srinivas Ponnapalli - [chaitanyasponnapalli](https://github.com/chaitanyasponnapalli)
 
@@ -41,23 +41,25 @@ Pooja Shende [poojadshende](https://github.com/poojadshende)
 
 Pratik Gundlupet Venkatesh - [pgundlupetvenkatesh](https://github.com/pgundlupetvenkatesh)
 
+Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
+
 Priyanka Bandaru - [pbandaru] (https://github.com/priyankabandaru)
 
 Rahul Gaikwad [rahulhgaikwad] (https://github.com/rahulhgaikwad)
 
 Rahul Shinde - [rahulvshinde] (https://github.com/rahulvshinde)
 
+Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
+
 Sagar Nanda - [snanda] (https://github.com/sagarnanda)
 
 Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 
-Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
+
 
 Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 
 Luis Cheung - [lcheung90] (https://github.com/lcheung90)
-
-Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
 
 Satyajeet Swamy - [satyajeetswamy] (https://github.com/satyajeetswamy)
 
