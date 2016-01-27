@@ -25,8 +25,11 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 
 ## Mozilla Public License (MPL 2.0)
+1)The Mozilla Public License (MPL) is simple CopyLeft License (https://www.mozilla.org/en-US/MPL/2.0/FAQ/)
+2) It allows the user of the software the freedom to use the software for any purpose, to distribute it, to    modify it, and to distribute modified versions of the software, under the terms of the license, without concern for royalties.(https://en.wikipedia.org/wiki/Apache_License)
+3) The Mozilla Public License (MPL) is a free, open source, and detailed software license developed and maintained by the Mozilla Foundation. (https://en.wikipedia.org/wiki/Mozilla_Public_License#cite_note-copyleft-6) 
+4) The MPL only creates obligations for you if you want to distribute the software outside your organization. (https://www.mozilla.org/en-US/MPL/2.0/FAQ/)
 
-- Its a Simple Copyleft license.
 
 ## Eclipse Public License (1.0)
 
