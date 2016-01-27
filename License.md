@@ -9,6 +9,7 @@
 * The MIT license specifically grants the right to "sublicense" in the text of the license itself.  The right to sublicense means that the party that receives code under the MIT license grant has the legal right to grant all license rights it received downstream to a third party to whom that licensee distributes the MIT code.
 * Notable Software licenses with MIT License: Ruby on Rails, Node.js, jQuery and the X Window System
 Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
+* The right to modify and distribute it privately is right guaranteed (https://www.mozilla.org/en-US/MPL/2.0/FAQ/)
 
 
 ## GNU GPL v3
