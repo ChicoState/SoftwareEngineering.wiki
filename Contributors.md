@@ -11,6 +11,8 @@ Akshay Bembalkar - [akshaybembalkar](https://github.com/akshaybembalkar)
 
 Akshay Deo - [deoakshay](https://github.com/deoakshay)
 
+Akshay Jain - [akshjain83] (https://github.com/akshjain83)
+
 Akshay Joshi - [joshiakshay91] (https://github.com/joshiakshay91)
 
 Amit Shinde [amits83](https://github.com/amits83)
