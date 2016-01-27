@@ -23,6 +23,8 @@ Chaitanya Srinivas Ponnapalli - [chaitanyasponnapalli](https://github.com/chaita
 
 Gangadhar Yelwande [gyelwande] (https://github.com/gyelwande)
 
+Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
+
 Kshitija Karkar - [kshitijakarkar](https://github.com/kshitijakarkar)
 
 Meghana Mancheela - [meghanamancheela] (https://github.com/meghanamancheela)
@@ -48,8 +50,6 @@ Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 Priyanka Bandaru - [pbandaru] (https://github.com/priyankabandaru)
 
 Luis Cheung - [lcheung90] (https://github.com/lcheung90)
-
-Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
 
 Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
 
