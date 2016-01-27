@@ -23,7 +23,7 @@ Amit Shinde [amits83](https://github.com/amits83)
 
 Chaitanya Srinivas Ponnapalli - [chaitanyasponnapalli](https://github.com/chaitanyasponnapalli)
 
-Gangadhar Yelwande [gyelwande] (https://github.com/gyelwande)
+Gangadhar Yelwande - [gyelwande] (https://github.com/gyelwande)
 
 Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
 
@@ -49,13 +49,13 @@ Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 
 Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
 
+Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
+
 Luis Cheung - [lcheung90] (https://github.com/lcheung90)
 
 Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
 
 Satyajeet Swamy - [satyajeetswamy] (https://github.com/satyajeetswamy)
-
-Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 
 Vikrantsinh Karande - [vkarande] (https://github.com/vkarande)
 
