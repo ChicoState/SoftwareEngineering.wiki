@@ -21,3 +21,8 @@
 distribute this software, either in source code form or as a compiled
 binary, for any purpose, commercial or non-commercial, and by any
 means.
+3. There are four common ways that works arrive in the public domain:
+      -the copyright has expired
+      -the copyright owner failed to follow copyright renewal rules
+      -the copyright owner deliberately places it in the public domain, known as “dedication,” or
+      -copyright law does not protect this type of work.
