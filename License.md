@@ -1,6 +1,6 @@
 ## MIT License
 * Permissive free software license
-* Also compatible with copyleft license
+* Also compatible with many copyleft licenses like GPL
 * It comes under FOSS license
 * Very limited restrictions on reuse
 * According to Github data, it is the most popular one
