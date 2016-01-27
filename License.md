@@ -34,7 +34,7 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 ## Eclipse Public License (1.0)
  1. It features weaker Copyleft provisions.
-2. The EPL grants these rights:
+ 2. The EPL grants these rights:
     * to copy, adapt and distribute the program in source or object code form
     * to distribute the code in object code form alone under a different licence, provided that licence is     compatible with the EPL 
     * patent rights from all contributors to use and make available the code
