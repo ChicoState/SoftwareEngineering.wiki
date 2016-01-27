@@ -41,9 +41,10 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 3. Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in 
    source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any
    means.(http://unlicense.org)
-3. There are four common ways that works arrive in the public domain:
+4. There are four common ways that works arrive in the public domain:
       -the copyright has expired
       -the copyright owner failed to follow copyright renewal rules
       -the copyright owner deliberately places it in the public domain, known as “dedication,” or
       -copyright law does not protect this type of work.
     (http://fairuse.stanford.edu/overview/public-domain/welcome/)
+5. Waives all copyright claims
