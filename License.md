@@ -15,6 +15,8 @@ Source [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 ## Mozilla Public License (MPL 2.0)
 
+- Its a Simple Copyleft license.
+
 ## Eclipse Public License (1.0)
 
 ## Public Domain "Unlicensed"
