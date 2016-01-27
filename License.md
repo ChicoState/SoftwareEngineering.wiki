@@ -1,3 +1,5 @@
+[Summarized license comparisons](http://choosealicense.com/licenses/)
+
 ## MIT License
 * Permissive free software license
 * Also compatible with many copyleft licenses like GPL
@@ -5,7 +7,7 @@
 * Very limited restrictions on reuse
 * According to Github data, it is the most popular one
 * MIT license can be integrated into GPL
-* The MIT license specifically grants the right to "sublicense" in the text of the license itself. The right to sublicense means that the party that receives code under the MIT license grant has the legal right to grant all license rights it received downstream to a third party to whom that licensee distributes the MIT code.
+* The MIT license specifically grants the right to "sublicense" in the text of the license itself
 Source [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 
