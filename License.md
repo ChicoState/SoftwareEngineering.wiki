@@ -10,7 +10,11 @@ Source [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 
 ## GNU GPL v3
-
+* Must state the changes
+* Must disclose source
+* Must include license
+* Can be used for commercial use
+* Cannot hold liable and cannot sublicense
 ## Apache License
 
 ## Mozilla Public License (MPL 2.0)
