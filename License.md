@@ -59,3 +59,5 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
       -copyright law does not protect this type of work.
     (http://fairuse.stanford.edu/overview/public-domain/welcome/)
 5. It's not global :- It doesn't make sense outside of a commonwealth ecosystem, is explicitly illegal in some places (Germany), and of unclear legality in others (Australia) [source :- http://programmers.stackexchange.com/questions/147111/what-is-wrong-with-the-unlicense]
+6. As a condition to exercising the rights and licenses granted for EPL - V1.0, each Recipient hereby assumes sole responsibility to secure any other intellectual property rights needed, if any. For example, if a third party patent license is required to allow Recipient to distribute the Program, it is Recipient's responsibility to acquire that license before distributing the Program.
+[source:- https://www.eclipse.org/legal/epl-v10.html]
