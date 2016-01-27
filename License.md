@@ -22,7 +22,8 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 ## Apache License
 - It allows the user of the software the freedom to use the software for any purpose, to distribute it, to    modify it, and to distribute modified versions of the software, under the terms of the license, without concern for royalties.(https://en.wikipedia.org/wiki/Apache_License)
-
+- permissive free software.
+- Ability to distribute original or modified work.
 
 ## Mozilla Public License (MPL 2.0)
 1)The Mozilla Public License (MPL) is simple CopyLeft License (https://www.mozilla.org/en-US/MPL/2.0/FAQ/)
