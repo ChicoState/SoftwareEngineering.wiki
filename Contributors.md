@@ -50,3 +50,5 @@ Luis Cheung - [lcheung90] (https://github.com/lcheung90)
 Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
 
 Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
+
+Satyajeet Swamy - [satyajeetswamy] (https://github.com/satyajeetswamy)
