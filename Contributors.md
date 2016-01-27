@@ -15,6 +15,8 @@ Akshay Joshi - [joshiakshay91] (https://github.com/joshiakshay91)
 
 Amit Shinde [amits83](https://github.com/amits83)
 
+Chaitanya Srinivas Ponnapalli - [chaitanyasponnapalli](https://github.com/chaitanyasponnapalli)
+
 Kshitija Karkar - [kshitijakarkar](https://github.com/kshitijakarkar)
 
 Parag Agrawal [pagrawal1407] (https://github.com/pagrawal1407)
