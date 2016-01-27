@@ -33,6 +33,12 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 
 
 ## Eclipse Public License (1.0)
+ 1. It features weaker Copyleft provisions.
+2. The EPL grants these rights:
+    * to copy, adapt and distribute the program in source or object code form
+    * to distribute the code in object code form alone under a different licence, provided that licence is     compatible with the EPL 
+    * patent rights from all contributors to use and make available the code
+    *  to distribute works which contain the code in combination with new code modules, and to license the new   code modules in any way the distributor wishes
 
 ## Public Domain "Unlicensed"
 1. The Unlicense is a template for disclaiming copyright monopoly interest in software you've written; 
@@ -41,10 +47,9 @@ Source: [MIT License wiki page] (https://en.wikipedia.org/wiki/MIT_License)
 3. Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in 
    source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any
    means.(http://unlicense.org)
-4. There are four common ways that works arrive in the public domain:
+3. There are four common ways that works arrive in the public domain:
       -the copyright has expired
       -the copyright owner failed to follow copyright renewal rules
       -the copyright owner deliberately places it in the public domain, known as “dedication,” or
       -copyright law does not protect this type of work.
     (http://fairuse.stanford.edu/overview/public-domain/welcome/)
-5. Waives all copyright claims
