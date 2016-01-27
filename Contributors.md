@@ -31,6 +31,8 @@ Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
 
 Kshitija Karkar - [kshitijakarkar](https://github.com/kshitijakarkar)
 
+Luis Cheung - [lcheung90] (https://github.com/lcheung90)
+
 Meghana Mancheela - [meghanamancheela] (https://github.com/meghanamancheela)
 
 Niranjan Molkeri - [nmolkeri] (https://github.com/nmolkeri)
@@ -53,16 +55,13 @@ Rohan Chordiya - [rchordiya] (https://github.com/rchordiya)
 
 Sagar Nanda - [snanda] (https://github.com/sagarnanda)
 
+Satyajeet Swamy - [satyajeetswamy] (https://github.com/satyajeetswamy)
+
+Sumeet Tulsani - [stulsani] (https://github.com/stulsani)
+
 Tejas Patil - [tpatil2] (https://github.com/tpatil2)
-
-
 
 Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 
-Luis Cheung - [lcheung90] (https://github.com/lcheung90)
-
-Satyajeet Swamy - [satyajeetswamy] (https://github.com/satyajeetswamy)
-
 Vikrantsinh Karande - [vkarande] (https://github.com/vkarande)
 
-Sumeet Tulsani - [stulsani] (https://github.com/stulsani)
