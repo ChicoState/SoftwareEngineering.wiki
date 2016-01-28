@@ -7,6 +7,7 @@ Resources for finding FOSS projects:
 
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
 * MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
-* Joomla! - [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked), [website](https://volunteers.joomla.org/)
+* Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
 * MySQL - [wiki](https://en.wikipedia.org/wiki/MySQL), [website](http://www.mysql.com/), [repository](http://code.openhub.net/project?pid=&ipid=305693&fp=305693&mp&projSelected=true&filterChecked)
+* VLC - [wiki](https://wiki.videolan.org/VLC_Source_code/), [website](http://www.videolan.org/vlc/)
 
