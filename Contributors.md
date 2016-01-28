@@ -19,6 +19,8 @@ Akshay Jain - [akshjain83] (https://github.com/akshjain83)
 
 Akshay Joshi - [joshiakshay91] (https://github.com/joshiakshay91)
 
+Amey Deshpande - [AmeyDeshpande] (https://github.com/AmeyDeshpande)
+
 Amit Shinde [amits83](https://github.com/amits83)
 
 Arjun Arun Kumar - [aarunkumar] (https://github.com/aarunkumar)
@@ -70,5 +72,3 @@ Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 
 Vikrantsinh Karande - [vkarande] (https://github.com/vkarande)
-
-Amey Deshpande - [AmeyDeshpande] (https://github.com/AmeyDeshpande)
