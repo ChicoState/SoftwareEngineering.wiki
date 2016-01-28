@@ -31,8 +31,6 @@ Diney Wankhede - [dineyw23](https://github.com/dineyw23)
 
 Gangadhar Yelwande - [gyelwande](https://github.com/gyelwande)
 
-Gangadhar Yelwande - [gyelwande] (https://github.com/gyelwande
-
 Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
 
 Kshitija Karkar - [kshitijakarkar](https://github.com/kshitijakarkar)
