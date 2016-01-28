@@ -49,6 +49,8 @@ Pritesh Jagani - [priteshjagani] (https://github.com/priteshjagani)
 
 Priyanka Bandaru - [pbandaru] (https://github.com/priyankabandaru)
 
+Priyanka Chordia - [pchordia15] (https://github.com/pchordia15)
+
 Rahul Gaikwad [rahulhgaikwad] (https://github.com/rahulhgaikwad)
 
 Rahul Shinde - [rahulvshinde] (https://github.com/rahulvshinde)
@@ -66,4 +68,3 @@ Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 
 Vikrantsinh Karande - [vkarande] (https://github.com/vkarande)
-
