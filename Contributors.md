@@ -25,7 +25,9 @@ Arjun Arun Kumar - [aarunkumar] (https://github.com/aarunkumar)
 
 Chaitanya Srinivas Ponnapalli - [chaitanyasponnapalli](https://github.com/chaitanyasponnapalli)
 
-Gangadhar Yelwande - [gyelwande] (https://github.com/gyelwande)
+Diney Wankhede - [dineyw23] - (https://github.com/dineyw23)
+
+Gangadhar Yelwande - [gyelwande] (https://github.com/gyelwande
 
 Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
 
