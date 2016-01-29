@@ -34,6 +34,7 @@ Resources for finding FOSS projects:
 * RethinkDB - [Rethinkdb on Github](https://github.com/rethinkdb/rethinkdb)
 * Rhythmbox - [wiki](https://wiki.gnome.org/Apps/Rhythmbox)
 * Salt Open (Saltstack community edition) - [Salt on Github](https://github.com/saltstack/salt)
+* Sugar ORM [Website] (http://satyan.github.io/sugar/)  [Github] (https://github.com/satyan/sugar)
 * The Art of Command Line [repository] (https://github.com/jlevy/the-art-of-command-line)
 * The Miranda NG Operation - [miranda instant messaging client](https://www.openhub.net/p/mirandang)
 * Ultimate++ - [website](http://www.ultimatepp.org/)
