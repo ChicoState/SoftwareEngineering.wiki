@@ -17,5 +17,7 @@ Resources for finding FOSS projects:
 * OpenProject - [wiki](https://en.wikipedia.org/wiki/OpenProject),[website](https://www.openproject.org/)
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
 * Bash - [website] (https://www.openhub.net/p/bash)
-* MIFOS - [website] (http://mifos.org/)  
+* MIFOS - [website] (http://mifos.org/)
+* LibreOffice - [wiki] (https://wiki.documentfoundation.org/Main_Page) [website] (https://www.libreoffice.org/)
+
 
