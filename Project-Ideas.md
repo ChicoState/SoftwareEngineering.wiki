@@ -11,6 +11,7 @@ Resources for finding FOSS projects:
 * Bash - [website] (https://www.openhub.net/p/bash)
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
 * CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
+* Ghost - [Website](https://ghost.org/)
 * Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
 * LibreOffice - [wiki] (https://wiki.documentfoundation.org/Main_Page) [website] (https://www.libreoffice.org/)
 * LibrePlan - [wiki](http://wiki.libreplan.org/twiki/bin/view/LibrePlan),[website](http://www.libreplan.com/home/), [repository](http://code.openhub.net/project?pid=&ipid=2995&fp=2995&mp&projSelected=true&filterChecked)
