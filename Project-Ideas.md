@@ -21,6 +21,7 @@ Resources for finding FOSS projects:
 * Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
 * LibreOffice - [wiki] (https://wiki.documentfoundation.org/Main_Page) [website] (https://www.libreoffice.org/)
 * LibrePlan - [wiki](http://wiki.libreplan.org/twiki/bin/view/LibrePlan),[website](http://www.libreplan.com/home/), [repository](http://code.openhub.net/project?pid=&ipid=2995&fp=2995&mp&projSelected=true&filterChecked)
+* LXC - Linux Containers [LXC on github](https://github.com/lxc/lxc)
 * MIFOS - [website] (http://mifos.org/)
 * MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
 * Mozilla - [wiki](https://wiki.mozilla.org/Education/) [website] (https://www.mozilla.org/en-US/)
