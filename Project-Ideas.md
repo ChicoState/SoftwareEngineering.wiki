@@ -35,3 +35,4 @@ Resources for finding FOSS projects:
 * The Miranda NG Operation - [miranda instant messaging client](https://www.openhub.net/p/mirandang)
 * Ultimate++ - [website](http://www.ultimatepp.org/)
 * VLC - [wiki](https://wiki.videolan.org/VLC_Source_code/), [website](http://www.videolan.org/vlc/)
+* BIRT - [Website](http://www.eclipse.org/birt/)
