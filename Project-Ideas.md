@@ -15,6 +15,7 @@ Resources for finding FOSS projects:
 * LibrePlan - [wiki](http://wiki.libreplan.org/twiki/bin/view/LibrePlan),[website](http://www.libreplan.com/home/), [repository](http://code.openhub.net/project?pid=&ipid=2995&fp=2995&mp&projSelected=true&filterChecked)
 * MIFOS - [website] (http://mifos.org/)
 * MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
+* MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
 * Mozilla - [wiki](https://wiki.mozilla.org/Education/) [website] (https://www.mozilla.org/en-US/)
 * MySQL - [wiki](https://en.wikipedia.org/wiki/MySQL), [website](http://www.mysql.com/), [repository](http://code.openhub.net/project?pid=&ipid=305693&fp=305693&mp&projSelected=true&filterChecked)
 * OGRE - [ogre](https://www.openhub.net/p/ogre)
