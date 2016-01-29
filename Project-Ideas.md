@@ -13,6 +13,7 @@ Resources for finding FOSS projects:
 * Bash - [website] (https://www.openhub.net/p/bash)
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
 * CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
+* Chromium web browser - [Wiki](https://en.wikipedia.org/wiki/Chromium_(web_browser)), [Website](https://www.chromium.org/Home)
 * Git - [website](https://www.openhub.net/p/git)
 * Ghost - [Website](https://ghost.org/)
 * Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
