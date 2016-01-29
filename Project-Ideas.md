@@ -12,7 +12,7 @@ Resources for finding FOSS projects:
 * VLC - [wiki](https://wiki.videolan.org/VLC_Source_code/), [website](http://www.videolan.org/vlc/)
 * Apache - [website](https://projects.apache.org/projects.html)
 * OpenOffice - [wiki](https://en.wikipedia.org/wiki/OpenOffice.org),[website](http://www.openoffice.org/), [repository](https://wiki.openoffice.org/wiki/Source_Code)
-* ProjectLibre - [website](http://www.projectlibre.org/), [repository](http://code.openhub.net/project?pid=&ipid=305500&fp=305500&mp&projSelected=true&filterChecked)
+* ProjectLibre (LibreOffice) - [website](http://www.projectlibre.org/), [repository](http://code.openhub.net/project?pid=&ipid=305500&fp=305500&mp&projSelected=true&filterChecked)
 * librePlan - [wiki](http://wiki.libreplan.org/twiki/bin/view/LibrePlan),[website](http://www.libreplan.com/home/), [repository](http://code.openhub.net/project?pid=&ipid=2995&fp=2995&mp&projSelected=true&filterChecked)
 * OpenProject - [wiki](https://en.wikipedia.org/wiki/OpenProject),[website](https://www.openproject.org/)
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
