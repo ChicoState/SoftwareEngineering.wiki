@@ -4,7 +4,7 @@ Resources for finding FOSS projects:
 * [OpenHub](https://www.openhub.net/)
 
 # Project ideas
-
+* Angular - [website](angular.io), [repository](https://github.com/angular/angular.js)
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
 * Apache - [website](https://projects.apache.org/projects.html)
 * Apache Traffic Server - [apache traffic server](https://www.openhub.net/p/trafficserver)
