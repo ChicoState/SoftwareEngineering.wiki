@@ -12,6 +12,7 @@ Resources for finding FOSS projects:
 * Audacity - [Website] (http://manual.audacityteam.org/man/Main_Page)
 * Bash - [website] (https://www.openhub.net/p/bash)
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
+* Django - [website] (https://www.djangoproject.com), [repo] (https://github.com/django/django)
 * CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
 * Chromium web browser - [Wiki](https://en.wikipedia.org/wiki/Chromium_(web_browser)), [Website](https://www.chromium.org/Home)
 * Firefox for Android [wiki] (https://wiki.mozilla.org/Mobile/Get_Involved)
