@@ -16,6 +16,7 @@ Resources for finding FOSS projects:
 * MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
 * Mozilla - [wiki](https://wiki.mozilla.org/Education/) [website] (https://www.mozilla.org/en-US/)
 * MySQL - [wiki](https://en.wikipedia.org/wiki/MySQL), [website](http://www.mysql.com/), [repository](http://code.openhub.net/project?pid=&ipid=305693&fp=305693&mp&projSelected=true&filterChecked)
+* OGRE - [ogre](https://www.openhub.net/p/ogre)
 * OpenOffice - [wiki](https://en.wikipedia.org/wiki/OpenOffice.org),[website](http://www.openoffice.org/), [repository](https://wiki.openoffice.org/wiki/Source_Code)
 * OpenProject - [wiki](https://en.wikipedia.org/wiki/OpenProject),[website](https://www.openproject.org/)
 * ProjectLibre (LibreOffice) - [website](http://www.projectlibre.org/), [repository](http://code.openhub.net/project?pid=&ipid=305500&fp=305500&mp&projSelected=true&filterChecked)
