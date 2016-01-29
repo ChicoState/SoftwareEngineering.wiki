@@ -32,5 +32,6 @@ Resources for finding FOSS projects:
 * OpenProject - [wiki](https://en.wikipedia.org/wiki/OpenProject),[website](https://www.openproject.org/)
 * ProjectLibre (LibreOffice) - [website](http://www.projectlibre.org/), [repository](http://code.openhub.net/project?pid=&ipid=305500&fp=305500&mp&projSelected=true&filterChecked)
 * Rhythmbox - [wiki](https://wiki.gnome.org/Apps/Rhythmbox)
+* The Art of Command Line [repository] (https://github.com/jlevy/the-art-of-command-line)
 * Ultimate++ - [website](http://www.ultimatepp.org/)
 * VLC - [wiki](https://wiki.videolan.org/VLC_Source_code/), [website](http://www.videolan.org/vlc/)
