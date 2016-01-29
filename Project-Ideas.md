@@ -15,6 +15,7 @@ Resources for finding FOSS projects:
 * LibreOffice - [wiki] (https://wiki.documentfoundation.org/Main_Page) [website] (https://www.libreoffice.org/)
 * LibrePlan - [wiki](http://wiki.libreplan.org/twiki/bin/view/LibrePlan),[website](http://www.libreplan.com/home/), [repository](http://code.openhub.net/project?pid=&ipid=2995&fp=2995&mp&projSelected=true&filterChecked)
 * MIFOS - [website] (http://mifos.org/)
+* The Miranda NG Operation - [miranda instant messaging client](https://www.openhub.net/p/mirandang)
 * MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
 * MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
 * Mozilla - [wiki](https://wiki.mozilla.org/Education/) [website] (https://www.mozilla.org/en-US/)
