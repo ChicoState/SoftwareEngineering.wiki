@@ -8,6 +8,7 @@ Resources for finding FOSS projects:
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
 * Apache - [website](https://projects.apache.org/projects.html)
 * Apache Traffic Server - [apache traffic server](https://www.openhub.net/p/trafficserver)
+* Atom Linter - [website] (https://atom.io/packages/linter)
 * Audacity - [Website] (http://manual.audacityteam.org/man/Main_Page)
 * Bash - [website] (https://www.openhub.net/p/bash)
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
