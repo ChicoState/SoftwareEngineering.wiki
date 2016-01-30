@@ -4,6 +4,7 @@ Resources for finding FOSS projects:
 * [OpenHub](https://www.openhub.net/)
 
 # Project ideas
+* Akka - [website](http://akka.io/), [repository](https://github.com/akka/akka)
 * Angular.js - [website](https://angular.io/), [repository](https://github.com/angular/angular.js)
 * ASCEND- [Website](http://ascend4.org/Main_Page)
 * React Js - [website](https://facebook.github.io/react/), [repository](https://github.com/facebook/react)
@@ -25,8 +26,10 @@ Resources for finding FOSS projects:
 * Firefox for Android [wiki] (https://wiki.mozilla.org/Mobile/Get_Involved)
 * Firefox OS [website] (https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Building_and_installing_Firefox_OS)
 * Flask - [repo] (https://github.com/mitsuhiko/flask)
+* GeoGebra - [website](http://www.geogebra.org/), [repository](https://github.com/geogebra/geogebra)
 * Git - [website](https://www.openhub.net/p/git)
 * Ghost - [Website](https://ghost.org/)
+* Java Native Access - [website](https://en.wikipedia.org/wiki/Java_Native_Access), [repository](https://github.com/java-native-access/jna)
 * Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
 * legit - [repo] (https://github.com/kennethreitz/legit)
 * LibreOffice - [wiki] (https://wiki.documentfoundation.org/Main_Page) [website] (https://www.libreoffice.org/)
