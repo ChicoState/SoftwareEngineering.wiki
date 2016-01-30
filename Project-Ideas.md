@@ -21,6 +21,7 @@ Resources for finding FOSS projects:
 * Chromium web browser - [Wiki](https://en.wikipedia.org/wiki/Chromium_(web_browser)), [Website](https://www.chromium.org/Home)
 * Firefox for Android [wiki] (https://wiki.mozilla.org/Mobile/Get_Involved)
 * Firefox OS [website] (https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Building_and_installing_Firefox_OS)
+* Flask - [repo] (https://github.com/mitsuhiko/flask)
 * Git - [website](https://www.openhub.net/p/git)
 * Ghost - [Website](https://ghost.org/)
 * Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
