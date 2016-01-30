@@ -67,6 +67,8 @@ Sagar Nanda - [snanda] (https://github.com/sagarnanda)
 
 Satyajeet Swamy - [satyajeetswamy] (https://github.com/satyajeetswamy)
 
+Siddharth Shah - [siddharthshah012] (https://github.com/siddharthshah012)
+
 Sumeet Tulsani - [stulsani] (https://github.com/stulsani)
 
 Tejas Patil - [tpatil2] (https://github.com/tpatil2)
