@@ -39,6 +39,7 @@ Resources for finding FOSS projects:
 * MySQL - [wiki](https://en.wikipedia.org/wiki/MySQL), [website](http://www.mysql.com/), [repository](http://code.openhub.net/project?pid=&ipid=305693&fp=305693&mp&projSelected=true&filterChecked)
 * Node SQLite3 [Github] (https://github.com/mapbox/node-sqlite3)
 * OGRE - [ogre](https://www.openhub.net/p/ogre)
+* OregonCore- [Website](http://oregon-core.net), [Repository](https://github.com/OregonCore/OregonCore)
 * OpenOffice - [wiki](https://en.wikipedia.org/wiki/OpenOffice.org),[website](http://www.openoffice.org/), [repository](https://wiki.openoffice.org/wiki/Source_Code)
 * OpenProject - [wiki](https://en.wikipedia.org/wiki/OpenProject),[website](https://www.openproject.org/)
 * PredictionIO - [wiki](https://prediction.io/)
