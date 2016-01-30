@@ -16,6 +16,7 @@ Resources for finding FOSS projects:
 * Bash - [website] (https://www.openhub.net/p/bash)
 * Bootstrap - [Website](http://getbootstrap.com), [repo](https://github.com/twbs/bootstrap)
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
+* Brackets - [website](http://brackets.io/), [repo](https://github.com/adobe/brackets)
 * Django - [website] (https://www.djangoproject.com), [repo] (https://github.com/django/django)
 * Docker-py [repo] (https://github.com/docker/docker-py)
 * CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
