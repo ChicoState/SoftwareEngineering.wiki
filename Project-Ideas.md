@@ -41,6 +41,7 @@ Resources for finding FOSS projects:
 * OGRE - [ogre](https://www.openhub.net/p/ogre)
 * OpenOffice - [wiki](https://en.wikipedia.org/wiki/OpenOffice.org),[website](http://www.openoffice.org/), [repository](https://wiki.openoffice.org/wiki/Source_Code)
 * OpenProject - [wiki](https://en.wikipedia.org/wiki/OpenProject),[website](https://www.openproject.org/)
+* PredictionIO - [wiki](https://prediction.io/)
 * ProjectLibre (LibreOffice) - [website](http://www.projectlibre.org/), [repository](http://code.openhub.net/project?pid=&ipid=305500&fp=305500&mp&projSelected=true&filterChecked)
 * RethinkDB - [Rethinkdb on Github](https://github.com/rethinkdb/rethinkdb)
 * Rhythmbox - [wiki](https://wiki.gnome.org/Apps/Rhythmbox)
