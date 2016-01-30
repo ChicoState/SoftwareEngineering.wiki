@@ -50,3 +50,5 @@ Resources for finding FOSS projects:
 * BIRT - [Website](http://www.eclipse.org/birt/)
 * ZXing [Github] (https://github.com/zxing/zxing)
 * Firebug - https://www.openhub.net/p/firebug 
+* Resource-efficient cloud computing
+ - (https://web.stanford.edu/group/mast/cgi-bin/drupal/content/resource-efficient-cloud-computing)
