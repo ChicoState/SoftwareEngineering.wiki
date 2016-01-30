@@ -28,6 +28,7 @@ Resources for finding FOSS projects:
 * Git - [website](https://www.openhub.net/p/git)
 * Ghost - [Website](https://ghost.org/)
 * Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
+* legit - [repo] (https://github.com/kennethreitz/legit)
 * LibreOffice - [wiki] (https://wiki.documentfoundation.org/Main_Page) [website] (https://www.libreoffice.org/)
 * LibrePlan - [wiki](http://wiki.libreplan.org/twiki/bin/view/LibrePlan),[website](http://www.libreplan.com/home/), [repository](http://code.openhub.net/project?pid=&ipid=2995&fp=2995&mp&projSelected=true&filterChecked)
 * LXC - Linux Containers [LXC on github](https://github.com/lxc/lxc)
