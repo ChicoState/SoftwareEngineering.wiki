@@ -13,6 +13,7 @@ Resources for finding FOSS projects:
 * Atom Linter - [website] (https://atom.io/packages/linter)
 * Audacity - [Website] (http://manual.audacityteam.org/man/Main_Page)
 * Bash - [website] (https://www.openhub.net/p/bash)
+* Bootstrap - [Website](http://getbootstrap.com), [repo](https://github.com/twbs/bootstrap)
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
 * Django - [website] (https://www.djangoproject.com), [repo] (https://github.com/django/django)
 * CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
