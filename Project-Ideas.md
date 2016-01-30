@@ -49,4 +49,4 @@ Resources for finding FOSS projects:
 * VLC - [wiki](https://wiki.videolan.org/VLC_Source_code/), [website](http://www.videolan.org/vlc/)
 * BIRT - [Website](http://www.eclipse.org/birt/)
 * ZXing [Github] (https://github.com/zxing/zxing)
-* Firebug - [wiki] [https://www.openhub.net/p/firebug] 
+* Firebug - https://www.openhub.net/p/firebug 
