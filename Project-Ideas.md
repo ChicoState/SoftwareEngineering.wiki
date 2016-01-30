@@ -52,3 +52,4 @@ Resources for finding FOSS projects:
 * Firebug - https://www.openhub.net/p/firebug 
 * Resource-efficient cloud computing
  - (https://web.stanford.edu/group/mast/cgi-bin/drupal/content/resource-efficient-cloud-computing)
+* CheckCell: data debugging for spreadsheets [http://dl.acm.org/citation.cfm?id=2660207]
