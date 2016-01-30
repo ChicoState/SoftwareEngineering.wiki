@@ -62,7 +62,7 @@ Resources for finding FOSS projects:
 * Resource-efficient cloud computing
  - (https://web.stanford.edu/group/mast/cgi-bin/drupal/content/resource-efficient-cloud-computing)
 * CheckCell: data debugging for spreadsheets [http://dl.acm.org/citation.cfm?id=2660207]
-* TimeFinder - http://timefinder.sourceforge.net/
-chromium(google crome) - [repo] (https://www.openhub.net/p/chrome)
-Scrapy - [repo] (https://github.com/scrapy/scrapy)
-JSverbalExpression - [repo] (https://github.com/VerbalExpressions/JSVerbalExpressions)
+* TimeFinder - http://timefinder.sourceforge.net
+* chromium(google crome) - [repo] (https://www.openhub.net/p/chrome)
+* Scrapy - [repo] (https://github.com/scrapy/scrapy)
+* JSverbalExpression - [repo] (https://github.com/VerbalExpressions/JSVerbalExpressions)
