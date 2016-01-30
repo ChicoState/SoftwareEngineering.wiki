@@ -70,3 +70,4 @@ Resources for finding FOSS projects:
 * chromium(google chrome) - [repo] (https://www.openhub.net/p/chrome)
 * Scrapy - [repo] (https://github.com/scrapy/scrapy)
 * JSverbalExpression - [repo] (https://github.com/VerbalExpressions/JSVerbalExpressions)
+* V8 (https://developers.google.com/v8/?hl=en) [https://github.com/v8/v8/wiki/Using%20Git]
