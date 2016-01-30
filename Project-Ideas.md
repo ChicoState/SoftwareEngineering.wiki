@@ -14,6 +14,7 @@ Resources for finding FOSS projects:
 * Atom Linter - [website] (https://atom.io/packages/linter)
 * Audacity - [Website] (http://manual.audacityteam.org/man/Main_Page)
 * Bash - [website] (https://www.openhub.net/p/bash)
+* big-list-of-naughty-strings - [repo](https://github.com/minimaxir/big-list-of-naughty-strings)
 * Bootstrap - [Website](http://getbootstrap.com), [repo](https://github.com/twbs/bootstrap)
 * BossyUI - [repository](https://github.com/buildcom/BossyUI), [website](https://bossyui.io)
 * Brackets - [website](http://brackets.io/), [repo](https://github.com/adobe/brackets)
