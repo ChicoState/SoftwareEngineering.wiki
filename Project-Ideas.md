@@ -32,6 +32,7 @@ Resources for finding FOSS projects:
 * Ghost - [Website](https://ghost.org/)
 * Java Native Access - [website](https://en.wikipedia.org/wiki/Java_Native_Access), [repository](https://github.com/java-native-access/jna)
 * Joomla! - [website](https://volunteers.joomla.org/), [repository](http://code.openhub.net/project?pid=&ipid=305902&fp=305902&mp&projSelected=true&filterChecked)
+*KDevelop - https://bugs.kde.org/show_bug.cgi?id=331883
 * legit - [repo] (https://github.com/kennethreitz/legit)
 * LibreOffice - [wiki] (https://wiki.documentfoundation.org/Main_Page) [website] (https://www.libreoffice.org/)
 * LibrePlan - [wiki](http://wiki.libreplan.org/twiki/bin/view/LibrePlan),[website](http://www.libreplan.com/home/), [repository](http://code.openhub.net/project?pid=&ipid=2995&fp=2995&mp&projSelected=true&filterChecked)
