@@ -78,3 +78,5 @@ Resources for finding FOSS projects:
 * Scrapy - [repo] (https://github.com/scrapy/scrapy)
 * JSverbalExpression - [repo] (https://github.com/VerbalExpressions/JSVerbalExpressions)
 * V8 (https://developers.google.com/v8/?hl=en) [https://github.com/v8/v8/wiki/Using%20Git]
+* CLAM Project (http://teachingopensource.org/index.php/Help_Wanted:_CLAM_Project)
+* Rehearsal Assistant(http://teachingopensource.org/index.php/Help_Wanted:_Rehearsal_Assistant)
