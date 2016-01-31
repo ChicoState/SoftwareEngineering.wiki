@@ -80,3 +80,4 @@ Resources for finding FOSS projects:
 * V8 (https://developers.google.com/v8/?hl=en) [https://github.com/v8/v8/wiki/Using%20Git]
 * CLAM Project (http://teachingopensource.org/index.php/Help_Wanted:_CLAM_Project)
 * Rehearsal Assistant(http://teachingopensource.org/index.php/Help_Wanted:_Rehearsal_Assistant)
+* Angry IP Scanner [website] (http://sourceforge.net/projects/ipscan/?source=directory) [repo] (https://github.com/angryziber/ipscan)
