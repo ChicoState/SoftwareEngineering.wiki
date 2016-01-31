@@ -82,3 +82,4 @@ Resources for finding FOSS projects:
 * Rehearsal Assistant(http://teachingopensource.org/index.php/Help_Wanted:_Rehearsal_Assistant)
 * Angry IP Scanner [website] (http://sourceforge.net/projects/ipscan/?source=directory) [repo] (https://github.com/angryziber/ipscan)
 * Open Source Routing Machine (https://www.openhub.net/p/osrm)
+* BarbequeRTRM - https://www.openhub.net/p/barbequertrm
