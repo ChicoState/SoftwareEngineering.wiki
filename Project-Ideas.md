@@ -29,7 +29,7 @@ Resources for finding FOSS projects:
 * CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
 * Chromium web browser - [Wiki](https://en.wikipedia.org/wiki/Chromium_(web_browser)), [Website](https://www.chromium.org/Home)
 * Duplo - [Website](http://duplo.sourceforge.net/), [repository](https://github.com/stefanbeller/duplo)
-* Firebird - [website](http://www.firebirdsql.org/), [Repo](git://git.code.sf.net/p/firebird/NETProvider master), [Code](http://svn.code.sf.net/p/firebird/code/firebird/trunk)
+* Firebird - [website](http://www.firebirdsql.org/), [SVN](http://svn.code.sf.net/p/firebird/code/python/fdb/trunk/), [Code](http://svn.code.sf.net/p/firebird/code/firebird/trunk), [OpenHub](https://www.openhub.net/p/firebird)
 * Firefox for Android [wiki] (https://wiki.mozilla.org/Mobile/Get_Involved)
 * Firefox OS [website] (https://developer.mozilla.org/en-US/docs/Mozilla/Firefox_OS/Building_and_installing_Firefox_OS)
 * Flask - [repo] (https://github.com/mitsuhiko/flask)
