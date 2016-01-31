@@ -13,6 +13,7 @@ Resources for finding FOSS projects:
 * Apache - [website](https://projects.apache.org/projects.html)
 * Apache log4cxx2 - [Website](http://logging.apache.org/log4cxx/), [repository](http://incubator.apache.org/projects/log4cxx2.html)
 * Apache Traffic Server - [apache traffic server](https://www.openhub.net/p/trafficserver)
+* Apache Xerces C++ - [website](http://xerces.apache.org/xerces-c/), [Code](https://svn.apache.org/repos/asf/xerces/c/trunk)
 * Atom Linter - [website] (https://atom.io/packages/linter)
 * Audacity - [Website] (http://manual.audacityteam.org/man/Main_Page)
 * Bash - [website] (https://www.openhub.net/p/bash)
