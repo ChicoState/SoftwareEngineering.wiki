@@ -29,10 +29,9 @@ Resources for finding FOSS projects:
 * CheckCell: data debugging for spreadsheets [http://dl.acm.org/citation.cfm?id=2660207]
 * chromium(google chrome) - [repo] (https://www.openhub.net/p/chrome)
 * CLAM Project (http://teachingopensource.org/index.php/Help_Wanted:_CLAM_Project)
+* CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
 * Django - [website] (https://www.djangoproject.com), [repo] (https://github.com/django/django)
 * Docker-py [repo] (https://github.com/docker/docker-py)
-* CPPcheck - [cppcheck](https://www.openhub.net/p/cppcheck)
-* Chromium web browser - [Wiki](https://en.wikipedia.org/wiki/Chromium_(web_browser)), [Website](https://www.chromium.org/Home)
 * Duplo - [Website](http://duplo.sourceforge.net/), [repository](https://github.com/stefanbeller/duplo)
 * Firebird - [website](http://www.firebirdsql.org/), [SVN](http://svn.code.sf.net/p/firebird/code/python/fdb/trunk/), [Code](http://svn.code.sf.net/p/firebird/code/firebird/trunk), [OpenHub](https://www.openhub.net/p/firebird)
 * Firebug - https://www.openhub.net/p/firebug 
