@@ -1,4 +1,4 @@
-**Productively Lost**
+**Be productively lost**
 
 **Ask for forgiveness, not permission**
 
