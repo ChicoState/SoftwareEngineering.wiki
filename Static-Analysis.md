@@ -1,5 +1,6 @@
 #Static Analysis
 
+(If you have an error that says: No Space left on device)
 You can follow this link:
 http://www.linuxfromscratch.org/blfs/view/svn/general/llvm.html
 
