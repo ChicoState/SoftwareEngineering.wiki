@@ -4,6 +4,7 @@ You can follow this link:
 http://www.linuxfromscratch.org/blfs/view/svn/general/llvm.html
 
 You might need to install following dependencies before following those instructions:
+
 sudo apt-get install binutils-multiarch
 sudo apt-get install gcc-4.7-arm-linux-gnueabihf                            
 sudo apt-get install g++-4.7-arm-linux-gnueabihf
