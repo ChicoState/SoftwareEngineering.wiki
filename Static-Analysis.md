@@ -9,3 +9,10 @@ You might need to install following dependencies before following those instruct
 sudo apt-get install binutils-multiarch
 sudo apt-get install gcc-4.7-arm-linux-gnueabihf                            
 sudo apt-get install g++-4.7-arm-linux-gnueabihf
+
+
+#libcxx c++ error message 
+
+Go to build folder and delete libcxx folder
+Similarly go to llvm folder and delete libcxx folder
+Then start from 3rd command in 7th step
