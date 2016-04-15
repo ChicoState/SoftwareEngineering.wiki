@@ -1,3 +1,7 @@
+Other static analysis tools available [for C++](https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis#C.2C_C.2B.2B)
+
+**For error reporting (and fixes), please copy the exact error message**
+
 #Static Analysis
 
 (If you have an error that says: No Space left on device)
