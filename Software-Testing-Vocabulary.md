@@ -21,6 +21,10 @@ or
 -Sanity Testing is the subset of Regression Testing and it is performed when we do not have enough time for doing testing.
 -A sanity test is usually unscripted.
 
+Regression Testing:
+* Whenever developers change or modify their software, even a small tweak can have unexpected consequences.  Testing existing software applications to make sure that a change or addition hasn’t broken any existing functionality is called regression testing. Its purpose is to catch bugs that may have been accidentally introduced into a new build or release candidate, and to ensure that previously eradicated bugs continue to stay dead.  By re-running testing scenarios that were originally scripted when known problems were first fixed, you can make sure that any new changes to an application haven’t resulted in a regression, or caused components that formerly worked to fail.  Such tests can be performed manually on small projects, but in most cases repeating a suite of tests each time an update is made is too time-consuming and complicated to consider, so an automated testing tool is typically required.
+
+
 **Why?**
 
 SANITY TESTING:
