@@ -75,7 +75,7 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 
 **Sources**
 
-https://technologyconversations.com/2013/12/11/black-box-vs-white-box-testing/
+1. https://technologyconversations.com/2013/12/11/black-box-vs-white-box-testing/
 
 ## Mutation Testing (*KDevelop*)
 
