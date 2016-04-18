@@ -97,7 +97,7 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 **Example(s)**
 
 
-*Website testing can be done through GUI (black box) or API (white box). Imagine you are tasked with testing a website that uses Google authentication. Writing a test that provides valid credentials and logs into the web application, would be an example of black box testing. However, if you write a test to verify each step of the OAuth2 protocol between your computer and Google's servers, then this test is an example of white box testing.
+- Website testing can be done through GUI (black box) or API (white box). Imagine you are tasked with testing a website that uses Google authentication. Writing a test that provides valid credentials and logs into the web application, would be an example of black box testing. However, if you write a test to verify each step of the OAuth2 protocol between your computer and Google's servers, then this test is an example of white box testing.
 
 **Sources**
 
