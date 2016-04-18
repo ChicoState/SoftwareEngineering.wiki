@@ -96,6 +96,7 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 - http://www.tutorialspoint.com/software_testing_dictionary/mutation_testing.htm
 - https://en.wikipedia.org/wiki/Mutation_testing
 - http://www.codeaffine.com/2015/10/05/what-the-heck-is-mutation-testing/
+
 ## Integration and System Testing (*MouseTrap*)
 
 **What?**
