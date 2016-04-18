@@ -129,6 +129,11 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 ## Integration and System Testing (*MouseTrap*)
 
 **What?**
+**System Testing:**
+- This is a black box testing.
+- Always performed after integration testing (High level testing)
+- For system testing do not require knowledge of internal design or structure or code.
+- Testers focus on finding bugs/defects based on software application behavior and expectation of end user.
 
 **Why?**
 
