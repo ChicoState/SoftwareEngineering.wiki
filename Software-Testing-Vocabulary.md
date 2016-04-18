@@ -68,6 +68,20 @@ Black-box testing (also known as functional testing) treats software under test 
 
 White-box testing (also known as clear box testing, glass box testing, transparent box testing, and structural testing) looks inside the software that is being tested and uses that knowledge as part of the testing process. If, for example, exception is thrown under certain conditions, test might want to reproduce those conditions. White-box testing requires internal knowledge of the system and programming skills. It provides internal perspective of the software under test.
 
+**Some of the advantages of white-box testing are:**
+
+- Efficient in finding errors and problems
+- Required knowledge of internals of the software under test is beneficial for thorough testing
+- Allows finding hidden errors
+- Programmers introspection
+- Helps optimizing the code
+- Due to required internal knowledge of the software, maximum coverage is obtained
+
+**Some of the disadvantages of white-box testing are:**
+
+- Might not find unimplemented or missing features
+- Requires high level knowledge of internals of the software under test
+- Requires code access
 
 **Why?**
 
