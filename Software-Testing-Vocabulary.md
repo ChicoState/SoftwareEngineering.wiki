@@ -115,7 +115,8 @@ Black-box testing (also known as functional testing) treats software under test 
 ***Tools for Mutation Testing***
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
 - [Mutagenesis](https://github.com/padraic/mutagenesis) - PHP mutation testing framework
-- [Jester](http://jester.sourceforge.net) [µJava](https://cs.gmu.edu/~offutt/mujava/) - Mutation Testing Tools for Java 
+- [Jester](http://jester.sourceforge.net) [µJava](https://cs.gmu.edu/~offutt/mujava/) - Mutation Testing Tools for Java.
+- [Insure++](https://www.parasoft.com/product/insure/?itemId=63) - C/C++ Mutation testing tool
 
 **Why?**
 
