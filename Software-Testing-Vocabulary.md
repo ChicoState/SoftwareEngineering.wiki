@@ -50,19 +50,19 @@ Black-box testing (also known as functional testing) treats software under test 
 
 **Some of the advantages of black-box testing are:**
 
--Efficient for large segments of code
+- Efficient for large segments of code
 
--Code access is not required
+- Code access is not required
 
--Separation between user’s and developer’s perspectives
+- Separation between user’s and developer’s perspectives
 
 **Some of the disadvantages of black-box testing are:**
 
-*Limited coverage since only a fraction of test scenarios is performed
+- Limited coverage since only a fraction of test scenarios is performed
 
-*Inefficient testing due to tester’s luck of knowledge about software internals
+- Inefficient testing due to tester’s luck of knowledge about software internals
 
-*Blind coverage since tester has limited knowledge about the application
+- Blind coverage since tester has limited knowledge about the application
 
 **White-box testing:**
 
