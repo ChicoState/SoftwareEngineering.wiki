@@ -125,6 +125,7 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 - Jester- Mutation Testing Tool for Java
 
 **Why?**
+- An approach where we can attain full coverage of the source program.
 
 **Example(s)**
 
