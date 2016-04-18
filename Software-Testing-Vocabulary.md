@@ -105,23 +105,6 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 - It is a type of White Box Testing which is mainly used for Unit Testing.
 - Mutation testing involves modifying a program in small ways, so it does not affect the overall objective of the program.
 
-**Mutation Testing Benefits:
-- It brings a whole new kind of errors to the developer's attention.
-- It is the most powerful method to detect hidden defects, which might be impossible to identify using the conventional testing techniques.
-- Tools such as Insure++ help us to find defects in the code using the state-of-the-art.
-- Increased customer satisfaction index as the product would be less buggy.
-- Debugging and Maintaining the product would be more easier than ever.
-
-**Automation of Mutation Testing:
-- Mutation testing is extremely time consuming and complicated to execute manually. 
-- To speed up the process, it is advisable to go for automation tools. 
-- Automation tools reduce cost of testing as well.
-
-**List of tools available -
-- Ninja Turtles- .net mutation testing tool
-- Mutagenesis- PHP mutation testing framework
-- Jester- Mutation Testing Tool for Java
-
 **Why?**
 
 **Example(s)**
