@@ -5,6 +5,7 @@
 ## Edge & Corner Cases and Boundary Testing (*Akka*)
 
 **What?**
+
 **Boundary Testing**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
 **Why?**
@@ -12,6 +13,7 @@
 **Example(s)**
 
 **Sources**
+
 **Boundary Testing**
 * https://books.google.com/books?id=-Jxobzm2ONkC&pg=PA246&dq=boundary+testing&hl=en&sa=X&ved=0ahUKEwiRlvCC3ZjMAhUPz2MKHcLmDosQ6AEIHTAA#v=onepage&q=boundary%20testing&f=false
 
