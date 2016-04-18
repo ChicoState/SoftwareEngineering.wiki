@@ -124,6 +124,7 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
 - [Mutagenesis](https://github.com/padraic/mutagenesis) - PHP mutation testing framework
 - [Jester](http://jester.sourceforge.net) - Mutation Testing Tool for Java
+- [Insure++](https://www.parasoft.com/product/insure/) - Mutation Testing Tool for c/c++
 
 **Why?**
 
