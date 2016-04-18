@@ -1,13 +1,12 @@
 # Software Testing
 
-# Software Testing
-
 ## Edge & Corner Cases and Boundary Testing (*Akka*)
 
 **What?**
 
 *BOUNDARY TESTING
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
+* It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
 
 **Why?**
 
@@ -17,7 +16,6 @@
 
 *BOUNDARY TESTING
 * https://books.google.com/books?id=-Jxobzm2ONkC&pg=PA246&dq=boundary+testing&hl=en&sa=X&ved=0ahUKEwiRlvCC3ZjMAhUPz2MKHcLmDosQ6AEIHTAA#v=onepage&q=boundary%20testing&f=false
-
 
 ## Sanity and Regression Testing (*Apache Spark*)
 
@@ -124,7 +122,6 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
 - [Mutagenesis](https://github.com/padraic/mutagenesis) - PHP mutation testing framework
 - [Jester](http://jester.sourceforge.net) - Mutation Testing Tool for Java
-- [Insure++](https://www.parasoft.com/product/insure/) - Mutation Testing Tool for c/c++
 
 **Why?**
 
