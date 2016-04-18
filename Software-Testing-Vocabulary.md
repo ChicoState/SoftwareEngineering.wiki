@@ -29,9 +29,14 @@ Regression Testing:
 
 SANITY TESTING:
 
--A Sanity test is used to determine a small section of the application is still working after a minor change.
+- A Sanity test is used to determine a small section of the application is still working after a minor change.
 Sanity testing is a cursory testing, it is performed whenever a cursory testing is sufficient to prove the application is functioning according to specifications. This level of testing is a subset of regression testing.
 Sanity testing is to verify whether requirements are met or not, checking all features breadth-first.
+
+- Sanity testing is performed after the build has clear the Smoke test and has been accepted by QA team for further testing, sanity testing checks the major functionality with finer details.
+
+- Sanity testing is performed when development team needs to know quick state of the product after they have done changes in the code or there is some controlled code change in a feature to fix any critical issue, and stringent release time-frame does not allow complete regression testing.
+
 
 **Example(s)**
 
