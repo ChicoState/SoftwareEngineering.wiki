@@ -150,6 +150,7 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 **Sources**
 http://www.softwaretestingclass.com/difference-between-system-testing-vs-integration-testing/
 http://www.softwaretestinghelp.com/system-testing/
+http://www.softwaretestinghelp.com/what-is-integration-testing/
 
 ## Alpha and Beta Testing (*Mozilla*)
 
