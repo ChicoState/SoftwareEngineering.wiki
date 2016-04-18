@@ -84,12 +84,14 @@ https://technologyconversations.com/2013/12/11/black-box-vs-white-box-testing/
 ## Alpha and Beta Testing (*Mozilla*)
 
 **What?**
+*Originally, the term alpha test meant the first phase of testing in a software development process. The first phase includes unit testing, component testing, and system testing. Beta testing can be considered "pre-release testing". In software development, a beta test is the second phase of software testing in which a sampling of the intended audience tries the product out.
 
 **Why?**
 
 **Example(s)**
 
 **Sources**
+1. http://whatis.techtarget.com/definition/beta-test
 
 ## Acceptance Testing (*RethinkDB*)
 
