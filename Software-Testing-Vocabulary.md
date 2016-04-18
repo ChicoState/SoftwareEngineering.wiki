@@ -83,13 +83,19 @@ White-box testing (also known as clear box testing, glass box testing, transpare
 ## Mutation Testing (*KDevelop*)
 
 **What?**
+- In Mutation Testing, tester mutate (change) certain statements in the source code and check if the test cases are able to find the errors.
+- It is a type of White Box Testing which is mainly used for Unit Testing.
+- Mutation testing involves modifying a program in small ways, so it does not affect the overall objective of the program.
 
 **Why?**
 
 **Example(s)**
 
 **Sources**
-
+- http://www.guru99.com/mutation-testing.html
+- http://www.tutorialspoint.com/software_testing_dictionary/mutation_testing.htm
+- https://en.wikipedia.org/wiki/Mutation_testing
+- http://www.codeaffine.com/2015/10/05/what-the-heck-is-mutation-testing/
 ## Integration and System Testing (*MouseTrap*)
 
 **What?**
