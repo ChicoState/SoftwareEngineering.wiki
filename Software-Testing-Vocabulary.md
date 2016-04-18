@@ -96,6 +96,7 @@ https://technologyconversations.com/2013/12/11/black-box-vs-white-box-testing/
 **Example(s)**
 
 **Sources**
+http://www.softwaretestingclass.com/difference-between-system-testing-vs-integration-testing/
 
 ## Alpha and Beta Testing (*Mozilla*)
 
