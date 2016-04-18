@@ -111,15 +111,17 @@ http://www.softwaretestingclass.com/difference-between-system-testing-vs-integra
 ## Alpha and Beta Testing (*Mozilla*)
 
 **What?**
-*Originally, the term alpha test meant the first phase of testing in a software development process. The first phase includes unit testing, component testing, and system testing. Beta testing can be considered "pre-release testing". In software development, a beta test is the second phase of software testing in which a sampling of the intended audience tries the product out.
+*Alpha testing is one of the most common software testing strategy used in software development. Its specially used by product development organizations.Originally, the term alpha test meant the first phase of testing in a software development process.Alpha testing is final testing before the software is released to the general public. It has two phases:  The first phase includes unit testing, component testing, and system testing.The goal is to catch bugs quickly. Beta testing can be considered "pre-release testing". In software development, a beta test is the second phase of software testing in which a sampling of the intended audience tries the product out.The goal of beta testing is to place your application in the hands of real users outside of your own engineering team to discover any flaws or issues from the user’s perspective that you would not want to have in your final, released version of the application.
 
 **Why?**
+Alpha testing is mainly used to find bugs whereas beta testing is used to see the working of software from intended customer's point of view 
 
 **Example(s)**
 
 **Sources**
 1. http://whatis.techtarget.com/definition/beta-test
-
+2. http://istqbexamcertification.com/what-is-beta-testing/
+3. http://www.centercode.com/blog/2011/01/alpha-vs-beta-testing/
 ## Acceptance Testing (*RethinkDB*)
 
 **What?**
