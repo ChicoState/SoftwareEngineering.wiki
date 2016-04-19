@@ -4,18 +4,31 @@
 
 ###**What?**
 
+#####**CORNER CASE**
+* Corner case is a situation that occurs when two or more parameters reach their minimum or maximum level
+* Boundary value analysis is used to test corner cases
+
 #####**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
 * It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
 
 ###**Why?**
 
+#####**CORNER CASE**
+* It is costly to test corner cases because they have to tested with maximal configurations of multiple parameters. Therefore they are tested less frequently. 
+
 #####**BOUNDARY TESTING**
 * As the input values at the extreme ends of input domain cause more application errors at the boundaries of input domain, Boundary Testing is useful to identify such errors at the boundaries rather than finding it at the center of the input domain.
 
 ###**Example(s)**
 
+#####**CORNER CASE**
+* When computer is put on load with processes using maximum CPU and RAM for long time. 
+
 ###**Sources**
+
+#####**CORNER CASE**
+* [Corner case](https://en.wikipedia.org/wiki/Corner_case)
 
 #####**BOUNDARY TESTING**
 * [Software Engineering: A Practitioner's Approach](https://books.google.com/books?id=-Jxobzm2ONkC&pg=PA246&dq=boundary+testing&hl=en&sa=X&ved=0ahUKEwiRlvCC3ZjMAhUPz2MKHcLmDosQ6AEIHTAA#v=onepage&q=boundary%20testing&f=false)
