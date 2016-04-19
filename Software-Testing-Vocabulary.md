@@ -191,10 +191,10 @@ Alpha testing is mainly used to find bugs whereas beta testing is used to see th
 
 - Variation between the user's version of a particular requirement and developed version of a particular requirement.
 
-**Example(s)**
+### **Example(s)**
 
 
-**Sources**
+### **Sources**
 
 1. [Software Testing Fundamentals](http://softwaretestingfundamentals.com/acceptance-testing/)
 2. [Tutorials Point](http://www.tutorialspoint.com/software_testing_dictionary/acceptance_testing.html)
