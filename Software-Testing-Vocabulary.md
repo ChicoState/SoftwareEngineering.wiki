@@ -2,20 +2,24 @@
 
 ## Edge & Corner Cases and Boundary Testing (*Akka*)
 
-**What?**
+###**What?**
 
-**BOUNDARY TESTING**
+#####**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
 * It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
 
-**Why?**
+###**Why?**
 
-**Example(s)**
+#####**BOUNDARY TESTING**
+* As the input values at the extreme ends of input domain cause more application errors at the boundaries of input domain, Boundary Testing is useful to identify such errors at the boundaries rather than finding it at the center of the input domain.
 
-**Sources**
+###**Example(s)**
 
-BOUNDARY TESTING
+###**Sources**
+
+#####**BOUNDARY TESTING**
 * [Software Engineering: A Practitioner's Approach](https://books.google.com/books?id=-Jxobzm2ONkC&pg=PA246&dq=boundary+testing&hl=en&sa=X&ved=0ahUKEwiRlvCC3ZjMAhUPz2MKHcLmDosQ6AEIHTAA#v=onepage&q=boundary%20testing&f=false)
+* [Software Testing Help](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
 
 ## Sanity and Regression Testing (*Apache Spark*)
 
