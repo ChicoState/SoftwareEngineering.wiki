@@ -4,7 +4,7 @@
 
 **What?**
 
-BOUNDARY TESTING
+**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
 * It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
 
