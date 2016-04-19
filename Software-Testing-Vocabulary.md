@@ -166,23 +166,26 @@ Alpha testing is mainly used to find bugs whereas beta testing is used to see th
 **What?**
 
 - Acceptance Testing is a type of testing which is performed to test whether or not the software developed meets the requirement specification and is acceptable.
-- Testing which is performed to check if user needs and requirements have been met, to determine  whether or not a system satisfies the `acceptance criteria` and to enable the user to determine whether or not to accept the system.
-- As it is done after the complete product has been developmed, this comes at the end of the ***SDLC*** but it is directly related to the first part of the SDLC which is **requirement analysis and gathering**.
+- Testing which is performed to check if user needs and requirements have been met, to determine  whether or not a system satisfies the **acceptance criteria** and to enable the user to determine whether or not to accept the system.
+- As it is done after the complete product has been developmed, this comes at the end of the **SDLC** but it is directly related to the first part of the SDLC which is **requirement analysis and gathering**.
 - We are basically finding whether the all the requirements have been met.
-- It is `BLACK BOX` testing which is not automated but generally is `ad-hoc`.
+- It is **BLACK BOX** testing which is not automated but generally is **ad-hoc**.
 
 **Why?**
 
 - Software has been developed keeping in mind the end user, the customer or the client.
 - Acceptance testing is not just verifying whether our software does what it says its more like whether the user feels that it does what it says.
 - Software development goal is to perform some task and satisfy the customer. We are building software for the customer and hence customer or the user should be satisfied with the software.
-- Done in two parts: 
+
+#### Done in two parts: 
 
 1. Internal Acceptance Testing: *Alpha Testing*
     - Developers checks if the user requirement has been met.
 2. External Acceptance Testing: *Beta Testing*
     - People not related directly to product but within the organization who have got us the development contract tests the software system.
     - The end-users does the final testing, uses all the features and checks for each functionality.
+
+#### Real Need:
 
 - There may be things which developers feels that they have covered but users does not.
 
@@ -192,3 +195,6 @@ Alpha testing is mainly used to find bugs whereas beta testing is used to see th
 
 
 **Sources**
+
+1. [Software Testing Fundamentals](http://softwaretestingfundamentals.com/acceptance-testing/)
+2. [Tutorials Point](http://www.tutorialspoint.com/software_testing_dictionary/acceptance_testing.html)
