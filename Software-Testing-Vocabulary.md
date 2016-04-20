@@ -254,6 +254,7 @@ Black-box testing (also known as functional testing) treats software under test 
   to have in your final, released version of the application.
 
 **Why?**
+
 Alpha testing is mainly used to find bugs whereas beta testing is used to see the working of software from intended customer's point of view
 
 #####**Why Alpha Testing**
@@ -273,6 +274,7 @@ Alpha testing is mainly used to find bugs whereas beta testing is used to see th
 - Early use of a software will ensure greater use of application after release.
 
 **Example(s)**
+
 Alpha testing is simulated or actual operational testing by potential users/customers or an independent test team at the developer's site. Alpha testing is often employed for off-the-shelf software as a form of internal acceptance testing before the software goes to beta testing.
 - For example, the patch releases of Mozilla, under the mozilla central source tree, are initially  tested 
   by mozilla developers and then made available to the active mozillian volunteers.
