@@ -7,7 +7,7 @@
 #####**EDGE CASE**
 * Edge case is a test case whose input is near a boundary limit where program changes from one behavior to another.
 * It occurs when operating parameters or variables are having extreme values (maximum and minimum limits).
-* "An edge case is where the program logic meets a boundary condition. A corner case is where you meet more than one boundary condition at once." 
+* In edge case, program logic meets one boundary condition, whereas in corner case it meets two or more than two boundary conditions at once." 
 
 #####**CORNER CASE**
 * Corner case is a situation that occurs when two or more parameters reach their minimum or maximum level.
@@ -17,15 +17,14 @@
 #####**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
 * It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning).
-* "Based on the edges of the equivalence classes, test cases can then be derived."
+* In this type of testing, test cases are derived by considering edges or min-max limits  of operating factors.
 
 ###**Why?**
 
 #####**EDGE CASE**
 * Advantages
-  * Clarify and identify gaps in the requirements
-  * Provide coverage for conditional statements
-  * Prevent mistakes arising from using the wrong comparison operator (e.g. coding “<”, when “<=” was intended)
+  * It gives coverage for conditional statements.
+  * It avoids errors generating from the use of wrong comparison operators.
 
 #####**CORNER CASE**
 * It is costly to test corner cases because they have to tested with maximal configurations of multiple parameters. Therefore they are tested less frequently. 
@@ -39,7 +38,7 @@
 ###**Example(s)**
 
 #####**EDGE CASE**
-* "Some common edge cases with min(), max(), 0, -1, and 1. (These are not all of the cases! Depending on what function you are writing there may be other inputs that are edge cases.) For arrays, some edge cases you can run into are the empty array, an array of length 1, and very long arrays."
+* The most common edge cases are minimum and maximum value, also 0, 1, -1. Input parameters for edge case change depending on what type of function developer is writing. For example, some edge cases for array could be the empty array, an array of length 1, and very long size of arrays.
 * A system will slow down when it is put on a load with process using only max CPU (that is only one factor).
 
 #####**CORNER CASE**
