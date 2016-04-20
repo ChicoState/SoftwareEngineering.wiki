@@ -228,17 +228,63 @@ Black-box testing (also known as functional testing) treats software under test 
 ## Alpha and Beta Testing (*Mozilla*)
 
 **What?**
-*Alpha testing is one of the most common software testing strategy used in software development. Its specially used by product development organizations.Originally, the term alpha test meant the first phase of testing in a software development process.Alpha testing is final testing before the software is released to the general public. It has two phases:  The first phase includes unit testing, component testing, and system testing.The goal is to catch bugs quickly. Beta testing can be considered "pre-release testing". In software development, a beta test is the second phase of software testing in which a sampling of the intended audience tries the product out.The goal of beta testing is to place your application in the hands of real users outside of your own engineering team to discover any flaws or issues from the user’s perspective that you would not want to have in your final, released version of the application.
+#####**Alpha Testing**
+- Alpha testing is testing of an application when development is about to complete. Minor design changes 
+  can  still be made as a result of alpha testing.
+- Alpha testing is typically performed by a group that is independent of the design team, but still within 
+  the company, e.g. in-house software test engineers, or software QA engineers.
+- Alpha testing is final testing before the software is released to the general public. It has two phases:
+   - In the first phase of alpha testing, the software is tested by in-house developers. They use 
+     either debugger software or hardware-assisted debuggers. The goal is to catch bugs quickly.
+   - In the second phase of alpha testing, the software is handed over to the software QA staff, for 
+     additional testing in an environment that is similar to the intended use.
+- Alpha testing is simulated or actual operational testing by potential users/customers or an independent 
+  test team at the developer’s site.
+
+#####**Beta Testing**
+
+- It is also known as field testing. It takes place at customer’s site. It sends the system to users 
+  who install it and use it under real-world working conditions.
+- In this phase of software development, applications are subjected to real world testing by the 
+  intended audience for the software.
+- The experiences of the early users are forwarded back to the developers who make final changes 
+  before releasing the software commercially.
+- The goal of beta testing is to place your application in the hands of real users outside of your 
+  own engineering team to discover any flaws or issues from the user’s perspective that you would not want 
+  to have in your final, released version of the application.
 
 **Why?**
-Alpha testing is mainly used to find bugs whereas beta testing is used to see the working of software from intended customer's point of view 
+Alpha testing is mainly used to find bugs whereas beta testing is used to see the working of software from intended customer's point of view
+
+#####**Why Alpha Testing**
+
+- Alpha testing is useful to determine the working of software,its robustness at early stages.
+- It can detect problems and errors beforehand, that may occur in future
+- It ensures quality service for user in terms of functionality, usability and reliability
+- Alpha testing provides results to know that it passes quality standards set by EPRI and ISO
+
+#####**Why Beta Testing**
+
+- User feedback on functionality of software can prove beneficial and errors can be fixed before its 
+  final release
+- Vast amount of people testing an application can discover many bugs and crashes that went unnoticed  
+  by software testing team.
+- Working on user input will increase the rate of user satisfaction.
+- Early use of a software will ensure greater use of application after release.
 
 **Example(s)**
+Alpha testing is simulated or actual operational testing by potential users/customers or an independent test team at the developer's site. Alpha testing is often employed for off-the-shelf software as a form of internal acceptance testing before the software goes to beta testing.
+- For example, the patch releases of Mozilla, under the mozilla central source tree, are initially  tested 
+  by mozilla developers and then made available to the active mozillian volunteers.
+
+Whenever an update is ready to release for any software application, for example, any Mozilla products, it is made available to public(developers and contributors) for testing to find and diagnose the final issues. The issues or the bugs are closed and a final release is made available. The Mozilla products are tested by the volunteer community and “ Beta versions can be made available to the open public to increase the feedback field to a maximal number of future users and to deliver value earlier, for an extended or even indefinite period of time.
+
 
 **Sources**
 1. http://whatis.techtarget.com/definition/beta-test
 2. http://istqbexamcertification.com/what-is-beta-testing/
 3. http://www.centercode.com/blog/2011/01/alpha-vs-beta-testing/
+
 ## Acceptance Testing (*RethinkDB*)
 
 ### **What?**
