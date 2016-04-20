@@ -46,7 +46,8 @@
 * When a computer is put on load with processes using maximum CPU and RAM for long time in same session, it will cause a system to slow down. 
 
 #####**BOUNDARY TESTING**
-*
+* In a Flight Reservation system, one can book a minimum of 1 to a maximum of 10 tickets at a time. Booking more than 10 tickets or less than 1 ticket is not allowed and is considered as invalid input. So the range here is set to be from 1-10, which gives the boundary values to be 0, 1, 10, 11, 99, 100.
+* Another example can be for a password field. If the password field should accept the numbers between 1-5 then, various combination of input conditions can be checked to validate the password. the boundary conditions for the password field will be 0, 1, 5, 6, 10.
 
 ###**Sources**
 
