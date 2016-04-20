@@ -283,6 +283,7 @@ Whenever an update is ready to release for any software application, for example
 
 
 **Sources**
+
 1. http://whatis.techtarget.com/definition/beta-test
 2. http://istqbexamcertification.com/what-is-beta-testing/
 3. http://www.centercode.com/blog/2011/01/alpha-vs-beta-testing/
