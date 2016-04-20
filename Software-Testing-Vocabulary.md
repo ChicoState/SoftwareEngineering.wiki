@@ -12,6 +12,7 @@
 #####**CORNER CASE**
 * Corner case is a situation that occurs when two or more parameters reach their minimum or maximum level.
 * Boundary value analysis is used to test corner cases.
+* Corner case contains two or more than two edge cases.
 
 #####**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
