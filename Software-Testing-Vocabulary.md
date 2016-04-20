@@ -72,6 +72,7 @@ Sanity testing is to verify whether requirements are met or not, checking all fe
 
 1. http://www.softwaretestinghelp.com/smoke-testing-and-sanity-testing-difference/
 2. http://stackoverflow.com/questions/28605496/what-is-the-difference-between-smoke-testing-and-sanity-testing
+3. https://smartbear.com/learn/automated-testing/what-is-regression-testing/
 
 ## White Box and Black Box Testing (*BossyUI*)
 
