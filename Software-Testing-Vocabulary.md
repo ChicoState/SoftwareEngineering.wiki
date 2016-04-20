@@ -154,6 +154,7 @@ Black-box testing (also known as functional testing) treats software under test 
 ## Integration and System Testing (*MouseTrap*)
 
 **What?**
+
 **Integration Testing**
 - Individual modules are combined and tested as a group.
 - Data transfer between the modules is tested.
@@ -166,6 +167,7 @@ Black-box testing (also known as functional testing) treats software under test 
 - Testers focus on finding bugs/defects based on software application behavior and expectation of end user.
 
 **Why?**
+
 **Why Integration testing**
 - Avoid waste in time.
 - Easy to find bugs in application.
@@ -177,6 +179,7 @@ Black-box testing (also known as functional testing) treats software under test 
 - In this step of testing, we check if system meets functional requirements or not.
 
 **Example(s)**
+
 - Integration Testing: A bank application where the there are different modules such as login, current balance, deposit, withdraw and transfers. Testing these modules based on the time when they are developed is an example of integration testing. The example can be more clear during the presentation.
 - System Testing: User is satisfied after using the same bank application performing all tasks without any problem.
  
