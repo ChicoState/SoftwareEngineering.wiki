@@ -38,13 +38,13 @@
 
 SANITY TESTING:
 
-** What ? **
+**What ?**
 
 "In software development, the sanity test (a form of software testing which offers "quick, broad, and shallow testing"[1]) determines whether it is possible and reasonable to proceed with further testing." - 1
 
 Sanity testing is a phase in which you use a minimal set of tests to determine sanity of the given system or application. It helps determine if the system/application is ready for further rigorous testing. 
 
-** Why ? **
+**Why ?**
 
 A software system/application usually has several subsystems within it before the final output is available. It is important that each of the subsystems is working and functional to allow the whole system to work. A sanity test which tests the overall software and help pinpoint when anyone or more of the subsystems are not working. A software tester can then proceed with that specific subsystem and do more rigorous testing.
 
