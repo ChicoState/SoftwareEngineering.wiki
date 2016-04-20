@@ -165,9 +165,10 @@ Black-box testing (also known as functional testing) treats software under test 
 ## Mutation Testing (*KDevelop*)
 
 **What?**
-- In Mutation Testing, tester mutate (change) certain statements in the source code and check if the test cases are able to find the errors.
-- It is a type of White Box Testing which is mainly used for Unit Testing.
-- Mutation testing involves modifying a program in small ways, so it does not affect the overall objective of the program.
+- Mutation testing is a structural testing technique,which uses the structure of the code to guide the testing process.It is rewriting the source code in small ways in order to remove the redundancies in the source code.
+-In mutation testing, we change certain statements in the source code and  and check if the test cases written for the original program are ale to find the errors.
+-It is a type of white box testing mainly used for unit testing.
+-The changes are kept extremely small so that they won’t effect the overall objective of the program.
 
 ***Tools for Mutation Testing***
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
@@ -176,6 +177,12 @@ Black-box testing (also known as functional testing) treats software under test 
 - [Insure++](https://www.parasoft.com/product/insure/?itemId=63) - C/C++ Mutation testing tool
 
 **Why?**
+ Advantages of Mutation Testing:
+*It is a powerful approach to attain high coverage of the source program.
+*This testing is capable comprehensively testing the mutant program.
+*Mutation testing brings a good level of error detection to the software developer.
+*This method uncovers ambiguities in the source code, and has the capacity to  detect all the faults in the program.
+*Customers are benefited from this testing by getting most reliable and stable system.
 
 **Example(s)**
 
