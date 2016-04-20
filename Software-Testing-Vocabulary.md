@@ -36,9 +36,9 @@
 
 ## Sanity and Regression Testing (*Apache Spark*)
 
-**What?**
-
 SANITY TESTING:
+
+**What?**
 
 - A sanity test is a narrow regression test that focuses on one or a few areas of functionality. Sanity testing is usually narrow and deep. 
 or
