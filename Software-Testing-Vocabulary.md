@@ -4,9 +4,14 @@
 
 ###**What?**
 
+#####**EDGE CASE**
+* Edge case is a test case whose input is near a boundary limit where program changes from one behavior to another.
+* It occurs when operating parameters or variables are having extreme values (maximum and minimum limits).
+* "An edge case is where the program logic meets a boundary condition. A corner case is where you meet more than one boundary condition at once." 
+
 #####**CORNER CASE**
-* Corner case is a situation that occurs when two or more parameters reach their minimum or maximum level
-* Boundary value analysis is used to test corner cases
+* Corner case is a situation that occurs when two or more parameters reach their minimum or maximum level.
+* Boundary value analysis is used to test corner cases.
 
 #####**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
@@ -22,10 +27,19 @@
 
 ###**Example(s)**
 
+#####**EDGE CASE**
+* "Some common edge cases with min(), max(), 0, -1, and 1. (These are not all of the cases! Depending on what function you are writing there may be other inputs that are edge cases.) For arrays, some edge cases you can run into are the empty array, an array of length 1, and very long arrays."
+* A system will slow down when it is put on a load with process using only max CPU (that is only one factor).
+
 #####**CORNER CASE**
-* When computer is put on load with processes using maximum CPU and RAM for long time. 
+* When a computer is put on load with processes using maximum CPU and RAM for long time in same session, it will cause a system to slow down. 
 
 ###**Sources**
+
+#####**EDGE CASE**
+* [Edge case](https://en.wikipedia.org/wiki/Edge_case)
+* (http://www.perlmonks.org/?node_id=226444)
+* (https://www.cs.cmu.edu/~rjsimmon/15122-s13/rec/07.pdf)
 
 #####**CORNER CASE**
 * [Corner case](https://en.wikipedia.org/wiki/Corner_case)
