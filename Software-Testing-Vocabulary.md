@@ -16,7 +16,7 @@
 
 #####**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
-* It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
+* It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning).
 * "Based on the edges of the equivalence classes, test cases can then be derived."
 
 ###**Why?**
@@ -32,8 +32,9 @@
 
 #####**BOUNDARY TESTING**
 * As the input values at the extreme ends of input domain cause more application errors at the boundaries of input domain, Boundary Testing is useful to identify such errors at the boundaries rather than finding it at the center of the input domain.
-* "Boundary Testing is good at uncovering or exposing the UI/and user input problems and is very clear in determining test cases as it usually results in a small set of test cases that can be easily covered by any software test analyst."
-* "One of the limitations of boundary value analysis is that it cannot be used for Boolean and logical variables. Additionally it cannot estimate boundary analysis for some cases such as countries, more over it has limitations that it is not useful for strongly-typed languages [4]. Also it is impossible to test all the dependencies between multiple combinations of the inputs."
+* Boundary Testing helps determine the test cases that can be easily covered by any software test analyst.
+* Although Boundary Testing covers the boundary conditions, it cannot be used for logical and boolean variables.
+* It is not possible to test all the dependencies between multiple combinations of the inputs.
 
 ###**Example(s)**
 
@@ -44,12 +45,15 @@
 #####**CORNER CASE**
 * When a computer is put on load with processes using maximum CPU and RAM for long time in same session, it will cause a system to slow down. 
 
+#####**BOUNDARY TESTING**
+*
+
 ###**Sources**
 
 #####**EDGE CASE**
 * [Edge case](https://en.wikipedia.org/wiki/Edge_case)
-* (http://www.perlmonks.org/?node_id=226444)
-* (https://www.cs.cmu.edu/~rjsimmon/15122-s13/rec/07.pdf)
+* [perlmonks.org](http://www.perlmonks.org/?node_id=226444)
+* [Principles of Imperative Computing](https://www.cs.cmu.edu/~rjsimmon/15122-s13/rec/07.pdf)
 
 #####**CORNER CASE**
 * [Corner case](https://en.wikipedia.org/wiki/Corner_case)
