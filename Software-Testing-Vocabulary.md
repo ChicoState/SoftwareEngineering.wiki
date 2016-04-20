@@ -152,7 +152,7 @@ Black-box testing (also known as functional testing) treats software under test 
 **Integration Testing**
 - Individual modules are combined and tested as a group.
 - Data transfer between the modules is tested.
-3.Basic Idea: When a project is developed there are different developers which work on different modules. If in a case where one module is developed before another we use Integration testing to test the developed module. There are two different approaches to handle integration testing. Top-down approach: where we use a stub, which works as helper function to test the module, it is not the exact module but it checks the basic implementation.  And similarly, we use Bottom-Up, approach where instead of stub we use drivers, which do the same work as a stub.   
+- Basic Idea: When a project is developed there are different developers which work on different modules. If in a case where one module is developed before another we use Integration testing to test the developed module. There are two different approaches to handle integration testing. Top-down approach: where we use a stub, which works as helper function to test the module, it is not the exact module but it checks the basic implementation.  And similarly, we use Bottom-Up, approach where instead of stub we use drivers, which do the same work as a stub.   
 
 **System Testing:**
 - This is a black box testing.
