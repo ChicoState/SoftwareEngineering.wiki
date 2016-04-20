@@ -150,8 +150,8 @@ Black-box testing (also known as functional testing) treats software under test 
 
 **What?**
 **Integration Testing**
-1.Individual modules are tested and combined and tested as a group.
-2.Data transfer between the modules is tested.
+- Individual modules are combined and tested as a group.
+- Data transfer between the modules is tested.
 3.Basic Idea: When a project is developed there are different developers which work on different modules. If in a case where one module is developed before another we use Integration testing to test the developed module. There are two different approaches to handle integration testing. Top-down approach: where we use a stub, which works as helper function to test the module, it is not the exact module but it checks the basic implementation.  And similarly, we use Bottom-Up, approach where instead of stub we use drivers, which do the same work as a stub.   
 
 **System Testing:**
@@ -162,9 +162,14 @@ Black-box testing (also known as functional testing) treats software under test 
 
 **Why?**
 **Why Integration testing**
-1.Avoid waste in time.
-2.Easy to find bugs in application.
-3.Each module in the application is thoroughly tested. 
+- Avoid waste in time.
+- Easy to find bugs in application.
+- Each module in the application is thoroughly tested.
+
+**Why System testing**
+- First level of testing in SDLC where the system is tested as a whole.
+- You can test, validate and verify both application Architecture and Business requirements.
+- In this step of testing, we check if system meets functional requirements or not.
 
 **Example(s)**
 Integration Testing: A bank application where the there are different modules such as login, current balance, deposit, withdraw and transfers. Testing these modules based on the time when they are developed is an example of integration testing. The example can be more clear during the presentation.
