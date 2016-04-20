@@ -248,7 +248,7 @@ Alpha testing is mainly used to find bugs whereas beta testing is used to see th
 
      - ***External Acceptance Testing***: After modifications(if any), Blackboard Inc. launch the app only for Chico State students to use the application and give their feedback.
 
-- Prof. Kevin provided us with `requirements` for ConnectX quiz. We wrote the tests, identified and described the bugs. Professor graded us based on his acceptance tests. Some students failed to meet the requirements and/or failed to identify the bugs, some students identified bugs but Professor those did not meet acceptance criteria. 
+- Prof. Kevin provided us with `requirements` for ConnectX quiz. We wrote the tests, identified and described the bugs. Professor graded us based on his acceptance tests. Some students failed to meet the requirements and/or failed to identify the bugs, some students identified bugs but those bugs did not meet Professor's acceptance criteria. 
 
 ### **Sources**
 
