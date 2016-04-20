@@ -17,14 +17,23 @@
 #####**BOUNDARY TESTING**
 * Boundary Testing also known as Boundary Value Analysis is a testing technique where the test cases are developed to check the input at or beyond the minimum and maximum boundary(limits).
 * It complements [Equivalence Partitioning](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
+* "Based on the edges of the equivalence classes, test cases can then be derived."
 
 ###**Why?**
+
+#####**EDGE CASE**
+* Advantages
+  * Clarify and identify gaps in the requirements
+  * Provide coverage for conditional statements
+  * Prevent mistakes arising from using the wrong comparison operator (e.g. coding “<”, when “<=” was intended)
 
 #####**CORNER CASE**
 * It is costly to test corner cases because they have to tested with maximal configurations of multiple parameters. Therefore they are tested less frequently. 
 
 #####**BOUNDARY TESTING**
 * As the input values at the extreme ends of input domain cause more application errors at the boundaries of input domain, Boundary Testing is useful to identify such errors at the boundaries rather than finding it at the center of the input domain.
+* "Boundary Testing is good at uncovering or exposing the UI/and user input problems and is very clear in determining test cases as it usually results in a small set of test cases that can be easily covered by any software test analyst."
+* "One of the limitations of boundary value analysis is that it cannot be used for Boolean and logical variables. Additionally it cannot estimate boundary analysis for some cases such as countries, more over it has limitations that it is not useful for strongly-typed languages [4]. Also it is impossible to test all the dependencies between multiple combinations of the inputs."
 
 ###**Example(s)**
 
