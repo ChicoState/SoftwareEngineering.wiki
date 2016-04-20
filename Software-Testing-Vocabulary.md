@@ -242,6 +242,13 @@ Alpha testing is mainly used to find bugs whereas beta testing is used to see th
 
 ### **Example(s)**
 
+- Blackboard Inc. hires you to develop a new mobile application for Blackboard. As a part of software development team, you build an android application, perform all types of tests and after system testing send it to Blackboard Inc. for acceptance testing. 
+
+1. ***Internal Acceptance***: Blackboard Inc. does their own tests to check if the the mobile application has all the major features and gives its feedback. 
+
+2. ***External Acceptance Testing***: After modifications(if any), Blackboard Inc. launch the app only for Chico State students to use the application and give their feedback.
+
+- Prof. Kevin provided us with `requirements` for ConnectX quiz. We wrote the tests, identified and described the bugs. Professor graded us based on his acceptance tests. Some students failed to meet the requirements and/or failed to identify the bugs, some students identified bugs but Professor those did not meet acceptance criteria. 
 
 ### **Sources**
 
