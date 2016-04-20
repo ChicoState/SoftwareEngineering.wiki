@@ -40,7 +40,7 @@ SANITY TESTING:
 
 **What ?**
 
-"In software development, the sanity test (a form of software testing which offers "quick, broad, and shallow testing"[1]) determines whether it is possible and reasonable to proceed with further testing." - 1
+"In software development, the sanity test (a form of software testing which offers "quick, broad, and shallow testing"[1]) determines whether it is possible and reasonable to proceed with further testing." - [1]
 
 Sanity testing is a phase in which you use a minimal set of tests to determine sanity of the given system or application. It helps determine if the system/application is ready for further rigorous testing. 
 
@@ -80,7 +80,7 @@ REGRESSION TESTING:
 
 **Sources**
 
-1. http://www.softwaretestinghelp.com/smoke-testing-and-sanity-testing-difference/
+1. https://en.wikipedia.org/wiki/Sanity_check#Software_development
 2. http://stackoverflow.com/questions/28605496/what-is-the-difference-between-smoke-testing-and-sanity-testing
 3. https://smartbear.com/learn/automated-testing/what-is-regression-testing/
 
