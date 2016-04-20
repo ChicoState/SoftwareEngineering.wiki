@@ -46,7 +46,7 @@ or
 - A sanity test is usually unscripted.
 
 Regression Testing:
-* Whenever developers change or modify their software, even a small tweak can have unexpected consequences.  Testing existing software applications to make sure that a change or addition hasn’t broken any existing functionality is called regression testing. 
+* During software development, small change after modifying or changing software may lead to unexpected consequences. Testing existing software applications to make sure that a change or addition hasn’t broken any existing functionality is called regression testing.
 
 
 **Why?**
