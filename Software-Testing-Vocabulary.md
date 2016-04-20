@@ -171,6 +171,9 @@ Black-box testing (also known as functional testing) treats software under test 
 http://www.softwaretestingclass.com/difference-between-system-testing-vs-integration-testing/
 http://www.softwaretestinghelp.com/system-testing/
 http://www.softwaretestinghelp.com/what-is-integration-testing/
+https://www.techopedia.com/definition/24590/system-integration-testing-sit
+http://istqbexamcertification.com/what-is-system-integration-testing/
+https://www.youtube.com/watch?v=QYCaaNz8emY
 
 ## Alpha and Beta Testing (*Mozilla*)
 
