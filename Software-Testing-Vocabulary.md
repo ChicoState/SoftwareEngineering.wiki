@@ -63,9 +63,9 @@ Sanity testing is to verify whether requirements are met or not, checking all fe
 
 REGRESSION TESTING:
 
-* The purpose of regression testing is to find bugs that may have been introduced after a new build and also to make sure that previous bugs have been eradicated.
+* The purpose of regression testing is to find bugs that may have been introduced after a new build and also to make sure that previous bugs does not show up again.
 
-* After modifying software, running previous test scenarios can be used to know the new problems and the changes have not result in any regression. In most cases, regression testing requires automating testing tool.
+* After modifying the software, running previous test scenarios can be used to know, if there new problems and the changes that are made have not resulted in any regression. In most cases, regression testing requires automating testing tool.
 
 
 
