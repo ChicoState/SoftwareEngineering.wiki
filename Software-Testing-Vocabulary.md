@@ -6,7 +6,7 @@
 
 #####**EDGE CASE**
 * Edge case is a test case whose input is near a boundary limit where program changes from one behavior to another.
-* It occurs when operating parameters or variables are having extreme values (maximum and minimum limits).
+* It occurs when operating parameter or variable is having extreme value (maximum or minimum limits).
 * In edge case, program logic meets one boundary condition, whereas in corner case it meets two or more than two boundary conditions at once." 
 
 #####**CORNER CASE**
