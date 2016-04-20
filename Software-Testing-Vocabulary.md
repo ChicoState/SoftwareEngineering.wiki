@@ -36,7 +36,7 @@
 
 ## Sanity and Regression Testing (*Apache Spark*)
 
-SANITY TESTING:
+### SANITY TESTING:
 
 **What ?**
 
@@ -46,7 +46,7 @@ Sanity testing is a phase in which you use a minimal set of tests to determine s
 
 **Why ?**
 
-A software system/application usually has several subsystems within it before the final output is available. It is important that each of the subsystems is working and functional to allow the whole system to work. A sanity test which tests the overall software and help pinpoint when anyone or more of the subsystems are not working. A software tester can then proceed with that specific subsystem and do more rigorous testing.
+A software system/application usually has several subsystems within it before the final output is available. It is important that each of the subsystems is working and functional to allow the whole system to work. A sanity test which tests the overall software helps pinpoint when anyone or more of the subsystems are not working. A software tester can then proceed with that specific subsystem and do more rigorous testing.
 
 Another use case for sanity checks is to ensure code sanity. In this , sanity tests ensure that arguments passed to functions and return values for functions are within permissible range specified by the requirement document.
 
@@ -56,7 +56,7 @@ Another use case for sanity checks is to ensure code sanity. In this , sanity te
 - So now the bug is reported by the testing team to the developer team to fix it. When the developing team fixes the bug and passed it to testing team than the testing team checks the other modules of the application means checks that fix bug does not affect the functionality of the other modules but keep one point always in mind that testing team only checks the extreme functionality of the modules, do not go deep to test the details because of the short time so this is the sanity testing.
 
 
-REGRESSION TESTING:
+### REGRESSION TESTING:
 
 **What?**
 
