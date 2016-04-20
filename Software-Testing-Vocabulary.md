@@ -53,7 +53,7 @@ Another use case for sanity checks is to ensure code sanity. In this , sanity te
 
 **Example(s)**
 
-- So now the bug is reported by the testing team to the developer team to fix it. When the developing team fixes the bug and passed it to testing team than the testing team checks the other modules of the application means checks that fix bug does not affect the functionality of the other modules but keep one point always in mind that testing team only checks the extreme functionality of the modules, do not go deep to test the details because of the short time so this is the sanity testing.
+- Suppose there are 3 pages in a website - Home page, Login page and categories page, we encounter an error in a login page. The problem might be some issue in display of login button or anything else. The testing sends the bug information to the developing team. A developer fixes the code and the tester has to test all three pages after fixing the bug on the login page to ensure that making changes in the login page hasn’t affected other pages. After the Regression testing is done, a minor bug arises in display of length of dialogue box of login page that has to be fixed and it is fixed by the developer. Now the testing is done only on that one particular dialogue to check if the bug is being reproduced. This is sanity testing. 
 
 
 ### REGRESSION TESTING:
