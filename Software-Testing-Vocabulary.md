@@ -177,15 +177,16 @@ Black-box testing (also known as functional testing) treats software under test 
 - In this step of testing, we check if system meets functional requirements or not.
 
 **Example(s)**
-Integration Testing: A bank application where the there are different modules such as login, current balance, deposit, withdraw and transfers. Testing these modules based on the time when they are developed is an example of integration testing. The example can be more clear during the presentation.
+- Integration Testing: A bank application where the there are different modules such as login, current balance, deposit, withdraw and transfers. Testing these modules based on the time when they are developed is an example of integration testing. The example can be more clear during the presentation.
+- System Testing: User is satisfied after using the same bank application performing all tasks without any problem.
  
 **Sources**
-http://www.softwaretestingclass.com/difference-between-system-testing-vs-integration-testing/
-http://www.softwaretestinghelp.com/system-testing/
-http://www.softwaretestinghelp.com/what-is-integration-testing/
-https://www.techopedia.com/definition/24590/system-integration-testing-sit
-http://istqbexamcertification.com/what-is-system-integration-testing/
-https://www.youtube.com/watch?v=QYCaaNz8emY
+- http://www.softwaretestingclass.com/difference-between-system-testing-vs-integration-testing/
+- http://www.softwaretestinghelp.com/system-testing/
+- http://www.softwaretestinghelp.com/what-is-integration-testing/
+- https://www.techopedia.com/definition/24590/system-integration-testing-sit
+- http://istqbexamcertification.com/what-is-system-integration-testing/
+- https://www.youtube.com/watch?v=QYCaaNz8emY
 
 ## Alpha and Beta Testing (*Mozilla*)
 
