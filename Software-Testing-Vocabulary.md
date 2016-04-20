@@ -46,7 +46,7 @@ or
 - A sanity test is usually unscripted.
 
 Regression Testing:
-* Whenever developers change or modify their software, even a small tweak can have unexpected consequences.  Testing existing software applications to make sure that a change or addition hasn’t broken any existing functionality is called regression testing. Its purpose is to catch bugs that may have been accidentally introduced into a new build or release candidate, and to ensure that previously eradicated bugs continue to stay dead.  By re-running testing scenarios that were originally scripted when known problems were first fixed, you can make sure that any new changes to an application haven’t resulted in a regression, or caused components that formerly worked to fail.  Such tests can be performed manually on small projects, but in most cases repeating a suite of tests each time an update is made is too time-consuming and complicated to consider, so an automated testing tool is typically required.
+* Whenever developers change or modify their software, even a small tweak can have unexpected consequences.  Testing existing software applications to make sure that a change or addition hasn’t broken any existing functionality is called regression testing. 
 
 
 **Why?**
@@ -60,6 +60,11 @@ Sanity testing is to verify whether requirements are met or not, checking all fe
 - Sanity testing is performed after the build has clear the Smoke test and has been accepted by QA team for further testing, sanity testing checks the major functionality with finer details.
 
 - Sanity testing is performed when development team needs to know quick state of the product after they have done changes in the code or there is some controlled code change in a feature to fix any critical issue, and stringent release time-frame does not allow complete regression testing.
+
+REGRESSION TESTING:
+* The purpose is to catch bugs that may have been accidentally introduced into a new build or release candidate, and to ensure that previously eradicated bugs continue to stay dead. 
+* By re-running testing scenarios that were originally scripted when known problems were first fixed, you can make sure that any new changes to an application haven’t resulted in a regression, or caused components that formerly worked to fail.
+* Such tests can be performed manually on small projects, but in most cases repeating a suite of tests each time an update is made is too time-consuming and complicated to consider, so an automated testing tool is typically required.
 
 
 **Example(s)**
