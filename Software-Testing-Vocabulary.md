@@ -60,15 +60,15 @@ Another use case for sanity checks is to ensure code sanity. In this , sanity te
 
 **What?**
 
-* During software development, small change after modifying or changing software may lead to unexpected consequences. Testing existing software applications to make sure that a change or addition hasn’t broken any existing functionality is called regression testing.
+* During software development, small change after modifying or changing software may lead to unexpected consequences. Testing existing software applications to make sure that a change or addition hasn’t broken any existing functionality is called regression testing.    - [1]
 
 
 
 **Why?**
 
-* The purpose of regression testing is to find bugs that may have been introduced after a new build and also to make sure that previous bugs does not show up again.
+* The purpose of regression testing is to find bugs that may have been introduced after a new build and also to make sure that previous bugs does not show up again.    - [1]
 
-* After modifying the software, running previous test scenarios can be used to know, if there new problems and the changes that are made have not resulted in any regression. In most cases, regression testing requires automating testing tool.
+* After modifying the software, running previous test scenarios can be used to know, if there new problems and the changes that are made have not resulted in any regression. In most cases, regression testing requires automating testing tool.    - [1]
 
 
 
