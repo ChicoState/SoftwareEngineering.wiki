@@ -69,7 +69,7 @@ REGRESSION TESTING:
 
 **Example(s)**
 
-- For Example in a project there are five modules like login page, home page, user detail page, new user creation, and task creation etc. So we have the bug in login page like on login page username field accepts the less than six alpha-numeric characters which are against the requirements as in requirements it is specified that username should not be below than six characters but as username accepts the less than six characters it is the bug.
+- Suppose there are 3 pages in a website - Home page, Login page and categories page, we encounter an error in a login page. The problem might be some issue in display of login button or anything else. The testing sends the bug information to the developing team. A developer fixes the code and the tester has to test all three pages after fixing the bug on the login page to ensure that making changes in the login page hasn’t affected other pages. This is regression testing. 
 
 - So now the bug is reported by the testing team to the developer team to fix it. When the developing team fixes the bug and passed it to testing team than the testing team checks the other modules of the application means checks that fix bug does not affect the functionality of the other modules but keep one point always in mind that testing team only checks the extreme functionality of the modules, do not go deep to test the details because of the short time so this is the sanity testing.
 
