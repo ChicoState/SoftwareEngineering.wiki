@@ -38,22 +38,17 @@
 
 SANITY TESTING:
 
-**What?**
+** What ? **
+"In software development, the sanity test (a form of software testing which offers "quick, broad, and shallow testing"[1]) determines whether it is possible and reasonable to proceed with further testing." - 1
 
-- A sanity test is a narrow regression test that focuses on one or a few areas of functionality. Sanity testing is usually narrow and deep. 
-or
-- Sanity Testing is the subset of Regression Testing and it is performed when we do not have enough time for doing testing.
-- A sanity test is usually unscripted.
+Sanity testing is a phase in which you use a minimal set of tests to determine sanity of the given system or application. It helps determine if the system/application is ready for further rigorous testing. 
 
-**Why?**
+** Why ? **
 
-- A Sanity test is used to determine a small section of the application is still working after a minor change.
-Sanity testing is a cursory testing, it is performed whenever a cursory testing is sufficient to prove the application is functioning according to specifications. This level of testing is a subset of regression testing.
-Sanity testing is to verify whether requirements are met or not, checking all features breadth-first.
+A software system/application usually has several subsystems within it before the final output is available. It is important that each of the subsystems is working and functional to allow the whole system to work. A sanity test which tests the overall software and help pinpoint when anyone or more of the subsystems are not working. A software tester can then proceed with that specific subsystem and do more rigorous testing.
 
-- Sanity testing is performed after the build has clear the Smoke test and has been accepted by QA team for further testing, sanity testing checks the major functionality with finer details.
+Another use case for sanity checks is to ensure code sanity. In this , sanity tests ensure that arguments passed to functions and return values for functions are within permissible range specified by the requirement document.
 
-- Sanity testing is performed when development team needs to know quick state of the product after they have done changes in the code or there is some controlled code change in a feature to fix any critical issue, and stringent release time-frame does not allow complete regression testing.
 
 **Example(s)**
 
