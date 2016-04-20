@@ -57,6 +57,7 @@
 #####**BOUNDARY TESTING**
 * [Software Engineering: A Practitioner's Approach](https://books.google.com/books?id=-Jxobzm2ONkC&pg=PA246&dq=boundary+testing&hl=en&sa=X&ved=0ahUKEwiRlvCC3ZjMAhUPz2MKHcLmDosQ6AEIHTAA#v=onepage&q=boundary%20testing&f=false)
 * [Software Testing Help](http://www.softwaretestinghelp.com/what-is-boundary-value-analysis-and-equivalence-partitioning)
+* [Boundary Testing](https://en.wikipedia.org/wiki/Boundary_testing)
 
 ## Sanity and Regression Testing (*Apache Spark*)
 
