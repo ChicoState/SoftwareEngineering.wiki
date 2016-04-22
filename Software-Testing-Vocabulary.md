@@ -151,6 +151,22 @@ Black-box testing (also known as functional testing) treats software under test 
 - Blind coverage since tester has limited knowledge about the application
 
 **Why?**
+**White Box testing**
+* Internal security holes
+* Broken or poorly structured paths in the coding process
+* The flow of specific inputs through the code
+* Expected output
+* The functionality of conditional loops
+* Testing each statement, object and function on an individual basis
+
+**How to implement White Box testing**
+1. Understand the code
+2. Execute test cases
+
+**Code coverage analysis in White Box testing**
+* Statement coverage
+* Branch coverage
+* Condition coverage
 
 **Example(s)**
 
