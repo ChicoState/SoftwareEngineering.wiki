@@ -187,28 +187,28 @@ Black-box testing (also known as functional testing) treats software under test 
 
 **Example(s)**
 * Operand replacement operators: Replace the operand with another operand(x with y or y with x) or with the constant value.
-         Example: If(x>y) replace x and y values
-                  If(5>y) replace x by constant 5
+        *  Example: If(x>y) replace x and y values
+                *   If(5>y) replace x by constant 5
 * Expression Modification Operators: Replace an operator or insertion of new operators in a program statement.
-	 Example: If(x==y)
- 	          We can replace == into >= and have mutant program as
-                  If(x>=y) and inserting ++ in the statement
-		  If(x==++y)
+	 * Example: If(x==y)
+ 	          * We can replace == into >= and have mutant program as
+                  * If(x>=y) and inserting ++ in the statement
+		  * If(x==++y)
 * Statement modification Operators: Programmatic statements are modified to create mutant programs.
-	Example:Delete the else part in an if-else statement.
- 	        Delete the entire if-else statement to check how program behaves
-	        Some of sample mutation operators:
-                	⁃	Goto Label Statement.
-                	⁃	Return statement replacement
-                        ⁃	Statement deletion
-                 	⁃	Unary operator insertion(Like - and ++)
-                	⁃	Logical connector replacement
-                	⁃	Comparable array name replacement
-                	⁃	Removing of else part in the if-else statement
-                	⁃	Adding or replacement of operators
-                	⁃	Statement replacement by changing the data
-                 	⁃	Data Modification for the variables
-                	⁃	Modification of data types in the program
+	* Example:Delete the else part in an if-else statement.
+*  	        Delete the entire if-else statement to check how program behaves
+* 	        Some of sample mutation operators:
+*                 	⁃	Goto Label Statement.
+*                 	⁃	Return statement replacement
+*                       ⁃	Statement deletion
+*                  	⁃	Unary operator insertion(Like - and ++)
+*                 	⁃	Logical connector replacement
+*                 	⁃	Comparable array name replacement
+*                 	⁃	Removing of else part in the if-else statement
+*                 	⁃	Adding or replacement of operators
+*                 	⁃	Statement replacement by changing the data
+*                  	⁃	Data Modification for the variables
+*                 	⁃	Modification of data types in the program
 
 **Sources**
 - http://www.guru99.com/mutation-testing.html
