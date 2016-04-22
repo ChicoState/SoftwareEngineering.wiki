@@ -7,7 +7,7 @@
 #####**EDGE CASE**
 * Edge case is a test case whose input is near a boundary limit where program changes from one behavior to another.
 * It occurs when operating parameter or variable is having extreme value (maximum or minimum limits).
-* In edge case, program logic meets one boundary condition, whereas in corner case it meets two or more than two boundary conditions at once.
+* In edge case, program logic meets one boundary condition, whereas in corner case it meets two or more than two boundary conditions at once.mu
 
 #####**CORNER CASE**
 * Corner case is a situation that occurs when two or more parameters reach their minimum or maximum level.
@@ -166,6 +166,9 @@ Black-box testing (also known as functional testing) treats software under test 
 
 **What?**
 * Mutation testing is a structural testing technique,which uses the structure of the code to guide the testing process.It is rewriting the source code in small ways in order to remove the redundancies in the source code.
+
+A method of software testing in which program or source code is deliberately manipulated, followed by suite of testing against the mutated code. The mutations introduced to source code are designed to imitate common programming errors. A good unit test suite typically detects the program mutations and fails automatically.
+
 * In mutation testing, we change certain statements in the source code and  and check if the test cases written for the original program are ale to find the errors.
 * It is a type of white box testing mainly used for unit testing.
 * The changes are kept extremely small so that they won’t effect the overall objective of the program.
