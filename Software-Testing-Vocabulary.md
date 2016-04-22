@@ -209,12 +209,31 @@ Black-box testing (also known as functional testing) treats software under test 
                         * Data Modification for the variables
                  	* Modification of data types in the program
 
+**code sample**
+int gcd(int x, int y){
+	int tmp=0;
+	if(y!=0){
+		tmp = x%y;
+		x=y;
+		y=tmp;
+	}
+	return x;
+}
+
+For this: 
+conditional mutant operator would be: changing y!=0 to y>0.
+arithmetic replacement operator: x%y to x*y
+absolute value insertion: abs(x)
+assignment operator replacement: x=y to x-=y
+variable replacement: x%y to y%y
+
 **Sources**
 - http://www.guru99.com/mutation-testing.html
 - http://www.tutorialspoint.com/software_testing_dictionary/mutation_testing.htm
 - https://en.wikipedia.org/wiki/Mutation_testing
 - http://www.codeaffine.com/2015/10/05/what-the-heck-is-mutation-testing/
 - https://www.simple-talk.com/dotnet/.net-tools/mutation-testing/
+
 
 ## Integration and System Testing (*MouseTrap*)
 
