@@ -2,7 +2,7 @@
 
 ## Edge & Corner Cases and Boundary Testing (*Akka*)
 
-###**What?**
+###**What?**m
 
 #####**EDGE CASE**
 * Edge case is a test case whose input is near a boundary limit where program changes from one behavior to another.
@@ -169,6 +169,8 @@ Black-box testing (also known as functional testing) treats software under test 
 * In mutation testing, we change certain statements in the source code and  and check if the test cases written for the original program are ale to find the errors.
 * It is a type of white box testing mainly used for unit testing.
 * The changes are kept extremely small so that they won’t effect the overall objective of the program.
+* How it works - 
+** First you start with a piece of production code that’s well covered by unit tests.  Once you’ve verified that all tests pass for a given piece of code it’s time to apply your mutation to your target assembly.
 
 ***Tools for Mutation Testing***
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
