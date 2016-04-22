@@ -169,8 +169,7 @@ Black-box testing (also known as functional testing) treats software under test 
 * In mutation testing, we change certain statements in the source code and  and check if the test cases written for the original program are ale to find the errors.
 * It is a type of white box testing mainly used for unit testing.
 * The changes are kept extremely small so that they won’t effect the overall objective of the program.
-* How it works - 
-** First you start with a piece of production code that’s well covered by unit tests.  Once you’ve verified that all tests pass for a given piece of code it’s time to apply your mutation to your target assembly.
+* How it works - First you start with a piece of production code that’s well covered by unit tests.  Once you’ve verified that all tests pass for a given piece of code it’s time to apply your mutation to your target assembly. After your code has been mutated, it’s time to re-run your original suite of unit tests against it.  If your tests are well written, any test that covers the mutated program code should fail.
 
 ***Tools for Mutation Testing***
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
@@ -179,8 +178,6 @@ Black-box testing (also known as functional testing) treats software under test 
 - [Insure++](https://www.parasoft.com/product/insure/?itemId=63) - C/C++ Mutation testing tool
 
 **Why?**
-
- ***Advantages of Mutation Testing:***
 * It is a powerful approach to attain high coverage of the source program.
 * This testing is capable comprehensively testing the mutant program.
 * Mutation testing brings a good level of error detection to the software developer.
@@ -242,7 +239,7 @@ Black-box testing (also known as functional testing) treats software under test 
 #####**Alpha Testing**
 - Alpha testing is testing of an application when development is about to complete. Minor design changes 
   can  still be made as a result of alpha testing.
-- Alpha testing is typically performed by a group that is independent of the design team, but still within 
+- Alpha testing is typically performed by a group thatmu is independent of the design team, but still within 
   the company, e.g. in-house software test engineers, or software QA engineers.
 - Alpha testing is final testing before the software is released to the general public. It has two phases:
    - In the first phase of alpha testing, the software is tested by in-house developers. They use 
