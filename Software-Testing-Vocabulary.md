@@ -325,6 +325,7 @@ Whenever an update is ready to release for any software application, for example
 
 - Acceptance Testing is a type of testing which is performed to test whether or not the software meets the requirement specification and is acceptable.
 - Testing which is performed to check if user needs and requirements have been met, to determine  whether or not a system satisfies the **acceptance criteria** and to enable the user to determine whether or not to accept the system.
+-It is not system testing (ensuring software does not crash and meets documented requirements), but rather ensures that the solution will work for the user (i.e., tests that the user accepts the solution); software vendors often refer to this as "Beta testing".
 - As it is done after the complete product has been developmed, this comes at the end of the **SDLC** but it is directly related to the first part of the SDLC which is **requirement analysis and gathering**.
 - We are basically finding whether all the requirements have been met.
 - It is **BLACK BOX** testing which is not automated and is generally **ad-hoc**.
