@@ -165,15 +165,11 @@ Black-box testing (also known as functional testing) treats software under test 
 ## Mutation Testing (*KDevelop*)
 
 **What?**
-* Mutation testing is a structural testing technique,which uses the structure of the code to guide the testing process.It is rewriting the source code in small ways in order to remove the redundancies in the source code.
-
-A method of software testing in which program or source code is deliberately manipulated, followed by suite of testing against the mutated code. The mutations introduced to source code are designed to imitate common programming errors. A good unit test suite typically detects the program mutations and fails automatically.
-
+* A method of software testing in which program or source code is deliberately manipulated, followed by suite of testing against the mutated code. The mutations introduced to source code are designed to imitate common programming errors. A good unit test suite typically detects the program mutations and fails automatically.
 * In mutation testing, we change certain statements in the source code and  and check if the test cases written for the original program are ale to find the errors.
 * It is a type of white box testing mainly used for unit testing.
 * The changes are kept extremely small so that they won’t effect the overall objective of the program.
 * How it works - First you start with a piece of production code that’s well covered by unit tests.  Once you’ve verified that all tests pass for a given piece of code it’s time to apply your mutation to your target assembly. After your code has been mutated, it’s time to re-run your original suite of unit tests against it.  If your tests are well written, any test that covers the mutated program code should fail.
-* Tools such as Insure++ help us to find defects in the code using the state-of-the-art.
 
 ***Tools for Mutation Testing***
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
