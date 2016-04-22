@@ -174,7 +174,6 @@ A method of software testing in which program or source code is deliberately man
 * The changes are kept extremely small so that they won’t effect the overall objective of the program.
 * How it works - First you start with a piece of production code that’s well covered by unit tests.  Once you’ve verified that all tests pass for a given piece of code it’s time to apply your mutation to your target assembly. After your code has been mutated, it’s time to re-run your original suite of unit tests against it.  If your tests are well written, any test that covers the mutated program code should fail.
 * Tools such as Insure++ help us to find defects in the code using the state-of-the-art.
-* 
 
 ***Tools for Mutation Testing***
 - [Ninja Turtles](http://www.mutation-testing.net) - .net mutation testing tool
