@@ -2,7 +2,7 @@
 
 ## Edge & Corner Cases and Boundary Testing (*Akka*)
 
-###**What?**m
+###**What?**
 
 #####**EDGE CASE**
 * Edge case is a test case whose input is near a boundary limit where program changes from one behavior to another.
