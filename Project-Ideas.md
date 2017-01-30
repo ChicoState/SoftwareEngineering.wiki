@@ -95,3 +95,4 @@ Resources for finding FOSS projects:
 * V8 (https://developers.google.com/v8/?hl=en) [https://github.com/v8/v8/wiki/Using%20Git]
 * VLC - [wiki](https://wiki.videolan.org/VLC_Source_code/), [website](http://www.videolan.org/vlc/)
 * ZXing [Github] (https://github.com/zxing/zxing)
+* Xenon [Github] (https://github.com/vmware/xenon)
