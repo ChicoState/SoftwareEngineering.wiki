@@ -3,7 +3,12 @@ Resources for finding FOSS projects:
 * [HFOSS Communities](http://foss2serve.org/index.php/HFOSS_Communities)
 * [OpenHub](https://www.openhub.net/)
 
-# Project ideas
+# Projects - Spring 2017
+* MIFOS - [website] (http://mifos.org/)
+* MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
+* Vault - [repo](https://github.com/hashicorp/vault) [website](https://www.vaultproject.io/)
+
+# Project ideas - Spring 2016
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
 * Akka - [website](http://akka.io/), [repository](https://github.com/akka/akka)
 * Angry IP Scanner [website] (http://sourceforge.net/projects/ipscan/?source=directory) [repo] (https://github.com/angryziber/ipscan)
