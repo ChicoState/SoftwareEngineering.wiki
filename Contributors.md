@@ -43,6 +43,8 @@ Luis Cheung - [lcheung90] (https://github.com/lcheung90)
 
 Meghana Mancheela - [meghanamancheela] (https://github.com/meghanamancheela)
 
+Michael Gonsalves - [mymercurialsky] (https://github.com/mymercurialsky)
+
 Mohit Athwani - [mohitathwani](https://github.com/mohitathwani)
 
 Niranjan Molkeri - [nmolkeri] (https://github.com/nmolkeri)
