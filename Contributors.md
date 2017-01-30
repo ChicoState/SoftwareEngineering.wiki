@@ -43,6 +43,8 @@ Luis Cheung - [lcheung90] (https://github.com/lcheung90)
 
 Meghana Mancheela - [meghanamancheela] (https://github.com/meghanamancheela)
 
+Mohit Athwani - [mohitathwani](https://github.com/mohitathwani)
+
 Niranjan Molkeri - [nmolkeri] (https://github.com/nmolkeri)
 
 Parag Agrawal [pagrawal1407] (https://github.com/pagrawal1407)
