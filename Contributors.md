@@ -9,6 +9,8 @@ Dr. Kevin Buffardi - [kbuffardi](https://github.com/kbuffardi)
 
 Abhinav Gupta - [abhi951990](https://github.com/abhi951990)
 
+Aditya Joshi - [amjoshi91](https://github.com/amjoshi91)
+
 Akshay Bembalkar - [akshaybembalkar](https://github.com/akshaybembalkar)
 
 Akshay Deo - [deoakshay](https://github.com/deoakshay)
