@@ -7,6 +7,7 @@ Resources for finding FOSS projects:
 * MIFOS - [website] (http://mifos.org/)
 * MouseTrap - [wiki](https://wiki.gnome.org/action/show/Projects/MouseTrap?action=show&redirect=MouseTrap)
 * Vault - [repo](https://github.com/hashicorp/vault) [website](https://www.vaultproject.io/)
+* Swift - [repo](https://github.com/apple/swift/) [website](https://www.swift.org)
 
 # Project ideas - Spring 2016
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
