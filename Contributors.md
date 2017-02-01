@@ -79,6 +79,8 @@ Siddharth Shah - [siddharthshah012] (https://github.com/siddharthshah012)
 
 Sumeet Tulsani - [stulsani] (https://github.com/stulsani)
 
+Tanay Khandke - [tkhandke] (https://github.com/tkhandke)
+
 Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 
 Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
