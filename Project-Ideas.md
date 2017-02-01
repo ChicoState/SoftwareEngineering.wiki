@@ -9,6 +9,7 @@ Resources for finding FOSS projects:
 * Vault - [repo](https://github.com/hashicorp/vault) [website](https://www.vaultproject.io/)
 * Swift - [repo](https://github.com/apple/swift/) [website](https://www.swift.org)
 * Bootstrap - [Website](http://getbootstrap.com), [repo](https://github.com/twbs/bootstrap)
+
 # Project ideas - Spring 2016
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
 * Akka - [website](http://akka.io/), [repository](https://github.com/akka/akka)
