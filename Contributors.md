@@ -33,6 +33,8 @@ Diney Wankhede - [dineyw23](https://github.com/dineyw23)
 
 Gangadhar Yelwande - [gyelwande](https://github.com/gyelwande)
 
+Jayesh Tambe - [jtambe] (https://github.com/jtambe)
+
 Kapil Jituri - [kapiljituri] (https://github.com/kapiljituri)
 
 Kunal Bhardwaj - [kunal006956665] (https://github.com/kunal006956665)
@@ -82,7 +84,5 @@ Tejas Patil - [tpatil2] (https://github.com/tpatil2)
 Vijay Parmar - [vsparmar] (https://github.com/vsparmar)
 
 Vikrantsinh Karande - [vkarande] (https://github.com/vkarande)
-
-Jayesh Tambe - [jtambe] (https://github.com/jtambe)
 
 Pinak Das - [pdas1] (https://github.com/pdas1)
