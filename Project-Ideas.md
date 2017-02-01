@@ -10,6 +10,7 @@ Resources for finding FOSS projects:
 * Swift - [repo](https://github.com/apple/swift/) [website](https://www.swift.org)
 * Bootstrap - [Website](http://getbootstrap.com), [repo](https://github.com/twbs/bootstrap)
 * React Js - [website](https://facebook.github.io/react/), [repository](https://github.com/facebook/react)
+* Xenon [Github] (https://github.com/vmware/xenon)
 
 # Project ideas - Spring 2016
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
@@ -98,4 +99,3 @@ Resources for finding FOSS projects:
 * V8 (https://developers.google.com/v8/?hl=en) [https://github.com/v8/v8/wiki/Using%20Git]
 * VLC - [wiki](https://wiki.videolan.org/VLC_Source_code/), [website](http://www.videolan.org/vlc/)
 * ZXing [Github] (https://github.com/zxing/zxing)
-* Xenon [Github] (https://github.com/vmware/xenon)
