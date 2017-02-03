@@ -11,7 +11,7 @@ Resources for finding FOSS projects:
 * Bootstrap - [Website](http://getbootstrap.com), [repo](https://github.com/twbs/bootstrap)
 * React Js - [website](https://facebook.github.io/react/), [repository](https://github.com/facebook/react)
 * Xenon [Github] (https://github.com/vmware/xenon)
-* Apache Kafka - [Website](http://kafka.apache.org/)
+* ~~Apache Kafka - [Website](http://kafka.apache.org/)~~
 
 # Project ideas - Spring 2016
 * AgileFant - [website](http://www.agilefant.com/), [repository](https://github.com/Agilefant/agilefant/wiki)
