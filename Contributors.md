@@ -31,6 +31,8 @@ Chaitanya Srinivas Ponnapalli - [chaitanyasponnapalli](https://github.com/chaita
 
 Diney Wankhede - [dineyw23](https://github.com/dineyw23)
 
+Ernest Premkumar Rajamedison - [erajamedison](https://github.com/ernestpremkumar)
+
 Gangadhar Yelwande - [gyelwande](https://github.com/gyelwande)
 
 Jayesh Tambe - [jtambe] (https://github.com/jtambe)
