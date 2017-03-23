@@ -4,6 +4,7 @@
 2. All possible outcomes of every decision in the unit being tested must be taken at least once.
 3. All possible outcomes of every condition in each decision in the unit must be taken at least once.
 4. It must be proven that every condition in each decision independently affects the outcome of that decision.
+
 *Note: MC/DC applies to all decisions in a unit, not just decisions that result in a branch decision.*
 ## What Is the Difference Between a Condition and a Decision?
 ### Condition
