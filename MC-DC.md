@@ -5,7 +5,7 @@
 3. All possible outcomes of every condition in each decision in the unit must be taken at least once.
 4. It must be proven that every condition in each decision independently affects the outcome of that decision.
 
-*Note: MC/DC applies to all decisions in a unit, not just decisions that result in a branch decision.*
+*Note: MC/DC applies to all decisions in a unit, not just decisions that result in a branch.*
 ## What Is the Difference Between a Condition and a Decision?
 ### Condition
 A condition is a Boolean expression that doesn't contain any Boolean operators (&&, ||, ==, >, etc.) A condition cannot be split up into simpler Boolean expressions.
