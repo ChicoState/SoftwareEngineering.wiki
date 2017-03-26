@@ -1,4 +1,8 @@
 # MC/DC Quick Guide
+## What is coverage?
+*Coverage refers to the extent to which a given verification activity has satisfied its objectives.*
+Coverage should be treated as a measure and not a method or a test which is expressed as the percentage of an activity that is accomplished.
+
 ## Coverage Criteria Overview
 1. All possible points of entry and exit in the unit being tested must be invoked at least once.
 2. All possible outcomes of every decision in the unit being tested must be taken at least once.
