@@ -1,3 +1,6 @@
+#TL;DR
+[Udacity video on MC/DC](https://www.youtube.com/watch?v=DivaWCNohdw)
+
 # MC/DC Quick Guide
 ## What is coverage?
 *Coverage refers to the extent to which a given verification activity has satisfied its objectives.*
