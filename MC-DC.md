@@ -80,3 +80,14 @@ been traversed appropriately.
 ##### Exit when
 Not all decisions must appear at the start of a loop. The 'exit when' statement can be used anywhere
 within a loop construct or a for loop to terminate the execution of the loop. 
+
+
+## Source vs Object Code Coverage
+If a language generates object code, for a level A software, in addition to MC.DC performed in previous steps on source code, extra object code segments need to be verified
+
+A single source code line may or may not generate multiple object code lines. 
+A testing suite that covers 100% lines in source code, may actually cover only 75% of object code
+Therefore, 100% source code coverage does not gurantee 100% object code coverage
+
+However, this additional analysis only applies for code lines that are not directly traceable. Majority of the times, this is satisfied by analyszing the object code to ensure that it is directly traceable to source code
+Since this method expects, compiler to behave as expected, one needs to qualify compiler features being used as verification tool
