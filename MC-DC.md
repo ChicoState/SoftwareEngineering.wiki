@@ -15,6 +15,10 @@ Coverage should be treated as a measure and not a method or a test which is expr
 A condition is a Boolean expression that doesn't contain any Boolean operators (&&, ||, ==, >, etc.) A condition cannot be split up into simpler Boolean expressions.
 ### Decision
 A decision is a Boolean expression that is made up of conditions and zero or more Boolean operators. If a decision doesn't contain any Boolean operators, it is considered a condition.
+
+## What is MC/DC?
+MC/DC ensures that every point of entry and exit has been evaluated or invoked at least once in the program. For this statement to be valid, we have to ensure that every condition in a decision has has taken all possible routes at least once, every decision has taken all possible routes at least once, and each condition in a decision independently affects that decision's outcome by keeping all other conditions constant.
+
 ## MC/DC Approaches
 ### Unique-Case Approach
 In order to show that each condition in a decision affects the outcome of that decision only a single condition is varied at a time while the others are held fixed. If changing the value of a single condition causes the outcome of the decision to change it can be assumed that the change in the condition's value is the cause for the change in the outcome.
