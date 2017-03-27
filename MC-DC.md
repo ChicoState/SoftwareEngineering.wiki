@@ -29,27 +29,27 @@ A practical approach is presented based on the gate-level representation of logi
 Mapping requirements-based test cases to source code structure reinforce the notion that structural coverage analysis is a check on the adequacy of requirements-based tests for a given source code implementation.
 The MC/DC approach provides steps for evaluating MC/DC claims without the aid of a coverage tool.
 
-## 'and' Gate
+#### 'and' Gate
 Minimum testing to achieve MC/DC for an 'and' gate requires the following:
 (1) All inputs are set to true with the output observed to be true. This requires one test case for each n-input 'and' gate.
 (2) Each and every input is set exclusively false with the output observed to be false. This requires n test cases for each n-input 'and' gate.
 Changing a single condition starting from a state where all inputs are true will change the outcome; that is, an 'and' gate is sensitive to any false input. Hence, a specific set of n+l test cases is needed for an n-input 'and' gate.
 
-## 'or' Gate
+#### 'or' Gate
 Minimum testing to achieve MC/DC for an 'or' gate requires the following:
 (1) All inputs are set false with the output observed to be false. This requires one test case for each n-input 'or' gate.
 (2) Each and every input is set exclusively true with the output observed to be true. This requires n test cases for each n-input 'or' gate.
 These requirements are based on an 'or' gate's sensitivity to a true input. Here again, n+l specific test cases are needed to test an n-input or gate. 
 
-## 'xor' Gate
+#### 'xor' Gate
 The xor gate differs from both the 'and' and the 'or' gates with respect to MC/DC in that there are multiple minimum test sets for a 'xor'. For a two-input 'xor' gate, any combination of three test cases will provide MC/DC.
 For a test set to distinguish between an 'or' and a 'xor' gate, it must contain test case where both the inputs are set to true.
 
-## 'not' Gate
+#### 'not' Gate
 The logical 'not' works differently from the previous gates: the 'not' works only on a single operand.
 That operand may be a single condition or a logical expression.
 
-## Comparators
+#### Comparators
 A comparator evaluates two numerical inputs and returns a Boolean based on the comparison criteria.
 The following comparison criteria are considered:
 • less than
@@ -63,7 +63,7 @@ and one test case with a false outcome. Hence, minimum testing for a comparator 
 (1) Input x set at a value above the comparison point (or y)
 (2) Input x set at a value below the comparison point (or y)
 
-## If-then-else Statement
+#### If-then-else Statement
 The if_then-else statement is a switch that controls the execution of the software.
 Minimum testing for the if-then-else statement requires the following:
 (1) Inputs that force the execution of the then path (that is, the decision evaluates to true)
@@ -72,11 +72,11 @@ Minimum testing for the if-then-else statement requires the following:
 For example, for a single condition Z, the statement if Z then...else.., requires only two test cases to
 achieve MC/DC. The decision in if X or Y or Z then.., else.., requires four test cases to achieve MC/DC.
 
-## Loop Statements
+#### Loop Statements
 Loop statements are constructs that cause a sequence of statements to be executed zero or more times.
 Constructs such as the while loop and the for loop are switches to control the execution of the software
 similar to an if-then-else construct. In the context of MC/DC, the challenge is to confirm that loops have
 been traversed appropriately.
-# Exit when
+##### Exit when
 Not all decisions must appear at the start of a loop. The 'exit when' statement can be used anywhere
 within a loop construct or a for loop to terminate the execution of the loop. 
