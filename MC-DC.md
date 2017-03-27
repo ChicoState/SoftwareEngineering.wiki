@@ -81,7 +81,7 @@ been traversed appropriately.
 Not all decisions must appear at the start of a loop. The 'exit when' statement can be used anywhere
 within a loop construct or a for loop to terminate the execution of the loop. 
 
-### Evaluation Method
+## Evaluation Method
 We can now understand what output is expected for which input using the operators used. They are described in the section above. MC/DC understands how many condition tests need to be checked before giving the final result as output. For example, if there is an 'and' operator (&), MC/DC will have to check for all conditions in the condition block to evaluate the final output if all of them true, but if one of the conditions is false in a 'and' clause, MC/DC directly outputs false as there is no need to evaluate other conditions i.e a false condition masks all other inputs in the condition statement.
 
 Similarly, in a 'OR' condition (||), MC/DC will evaluate conditions only until it finds one of them to be true. If all of them are false, it will evaluate all the conditions to make sure that no conditions are being satisfied, i.e a true statement masks all other conditions.
