@@ -19,7 +19,7 @@ A decision is a Boolean expression that is made up of conditions and zero or mor
 ### Unique-Case Approach
 In order to show that each condition in a decision affects the outcome of that decision only a single condition is varied at a time while the others are held fixed. If changing the value of a single condition causes the outcome of the decision to change it can be assumed that the change in the condition's value is the cause for the change in the outcome.
 
-### MC/DC Approach
+### Gate-Level Approach
 A practical approach is presented based on the gate-level representation of logic constructs to evaluate that given set of requirements conforms with three of the four requirements for MC/DC.
 
 • every decision in the program has taken all possible outcomes at least once
