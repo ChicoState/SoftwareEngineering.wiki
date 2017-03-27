@@ -12,7 +12,8 @@ Coverage should be treated as a measure and not a method or a test which is expr
 3. All possible outcomes of every condition in each decision in the unit must be taken at least once.
 4. It must be proven that every condition in each decision independently affects the outcome of that decision.
 
-##Types of Structural Coverage
+# Types of Structural Coverage
+
 1.Statement Coverage
 Every executable statement in the program is at least once,
 2.Decision Coverage
