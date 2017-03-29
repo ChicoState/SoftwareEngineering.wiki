@@ -14,20 +14,20 @@ Coverage should be treated as a measure and not a method or a test which is expr
 
 # Types of Structural Coverage
 
-1. Statement Coverage
+1. Statement Coverage    
 Every executable statement in the program is invoked at least once. Not desirable because analysis of logical
 expressions are not part of statement coverage analysis. 
-2. Decision Coverage
+2. Decision Coverage    
 Decision coverage ensures complete testing of control constructs:one for true outcome and false outcome.   
-3. Condition Coverage
+3. Condition Coverage   
 Condition coverage requires that each condition in a decision take on all possible outcomes at least
 once.    
-4. Condition/Decision Coverage
+4. Condition/Decision Coverage    
 Condition/decision coverage combines the requirements for decision coverage with those for condition
 coverage.Therefore a minimum of two test cases are necessary for each decision.   
-5. Modified Condition/Decision Coverage
+5. Modified Condition/Decision Coverage    
 It enhances the condition/decision coverage by requiring that each condition be shown to independently affect the outcome of the decision. The independence requirement ensures that the effect of each condition is tested relative to the other conditions.    
-6. Multiple Condition Coverage
+6. Multiple Condition Coverage    
 multiple condition coverage requires test cases that ensure each possible combination of inputs
 to a decision is executed at least once. There was a time when software engineers advocated requiring 100% multiple condition coverage(exhaustive testing) because it guaranteed all possible combinations of input. However, this is quite costly(O(2^n)) and MC/DC attempts to provide a useful alternative.  
 
