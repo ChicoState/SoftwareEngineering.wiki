@@ -1,0 +1,1 @@
+[Project Management Antipatterns](https://sourcemaking.com/antipatterns/software-project-management-antipatterns)
