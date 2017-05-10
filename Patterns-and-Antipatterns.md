@@ -14,4 +14,4 @@
 
 [Code Complete](https://www.amazon.com/Code-Complete-Practical-Handbook-Construction/dp/0735619670/ref=sr_1_1?ie=UTF8&qid=1494398803&sr=8-1&keywords=code+complete) by McConnell
 
-Robert Martin's [Software Development Principles, Patterns, and Patterns](https://www.amazon.com/Software-Development-Principles-Patterns-Practices/dp/0135974445/ref=sr_1_5?ie=UTF8&qid=1494398949&sr=8-5&keywords=Agile+Software+Development%3A), and [Code Clean](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/ref=sr_1_1?ie=UTF8&qid=1494399023&sr=8-1&keywords=clean+code)
+Robert Martin's [Software Development Principles, Patterns, and Patterns](https://www.amazon.com/Software-Development-Principles-Patterns-Practices/dp/0135974445/ref=sr_1_5?ie=UTF8&qid=1494398949&sr=8-5&keywords=Agile+Software+Development%3A), and [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882/ref=sr_1_1?ie=UTF8&qid=1494399023&sr=8-1&keywords=clean+code)
